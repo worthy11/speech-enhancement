@@ -1,7 +1,9 @@
 voicebank-demand
+BSRNN
 data
-*/saved_*
+figures
 results
+sources
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
