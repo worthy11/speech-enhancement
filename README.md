@@ -27,7 +27,7 @@ Trening i ewaluacja są zabezpieczone flagą `RESULTS_PRESENT`: jeśli w `RESULT
 
 Przy gotowych wynikach w `results_final/results/` nie trzeba powtarzać treningu; wystarczy uruchomić kolejno sekcje **Wstępny setup** oraz **Wizualizacja wyników**.
 
-**Uwaga:** Wizualizacja spektrogramów wymaga dodatkowo sekcji **Definicje podejść** oraz komórki **Instancje podejść**, ponieważ odtwarzaja sygnał na wyjściu modeli.
+**Uwaga:** Wizualizacja spektrogramów wymaga dodatkowo sekcji **Definicje podejść** oraz komórki **Instancje podejść**, ponieważ odtwarzają sygnał na wyjściu modeli.
 
 ## Zależności
 
@@ -74,7 +74,7 @@ Wykresy generowane przez notebook (m.in.):
 - heatmapy SNR-typ szumu (per pipeline oraz zbiorcze PESQ/STOI, delty, różnice modeli)
 - porównania sparowane: `paired_comparisons.pdf`
 - aktywność impulsowa SNN: `snn_spike_metrics_comparison.pdf`, `spike_*_by_{snr,noise_type}.pdf`
-- spektrogramy: `spectrogram_hard_p257_291.pdf`, `spectrogram_competitive_p257_344.pdf` (+ `spectrogram_metrics_*.json`)
+- spektrogramy: `spectrogram_hard_p257_175.pdf`, `spectrogram_competitive_p257_344.pdf` (+ `spectrogram_metrics_*.json`)
 
 ## Punkty kontrolne (checkpointy)
 
