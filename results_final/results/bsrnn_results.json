@@ -1,0 +1,6328 @@
+{
+  "pipeline": "bsrnn",
+  "config": {
+    "pipeline_name": "bsrnn",
+    "model_type": "BSRNNPipeline",
+    "seed": 123,
+    "external_checkpoint": "/content/drive/MyDrive/Colab Notebooks/THESIS/checkpoint",
+    "repo_url": "https://github.com/sungwon23/BSRNN.git",
+    "repo_commit": "5731ef92fb47a9e20a2a82684fec58b51dd369ee"
+  },
+  "split": {
+    "method": "GroupShuffleSplit",
+    "val_ratio": 0.2,
+    "random_state": 123,
+    "split_id": "gss_val0.2_seed123"
+  },
+  "parameters": {
+    "total": 2963024,
+    "trainable": 2963024,
+    "by_top_level_module": {
+      "band_split": 35908,
+      "norm_t1": 128,
+      "lstm_t1": 99328,
+      "fc_t1": 8256,
+      "norm_t2": 128,
+      "lstm_t2": 99328,
+      "fc_t2": 8256,
+      "norm_t3": 128,
+      "lstm_t3": 99328,
+      "fc_t3": 8256,
+      "norm_t4": 128,
+      "lstm_t4": 99328,
+      "fc_t4": 8256,
+      "norm_t5": 128,
+      "lstm_t5": 99328,
+      "fc_t5": 8256,
+      "norm_k1": 128,
+      "lstm_k1": 198656,
+      "fc_k1": 16448,
+      "norm_k2": 128,
+      "lstm_k2": 198656,
+      "fc_k2": 16448,
+      "norm_k3": 128,
+      "lstm_k3": 198656,
+      "fc_k3": 16448,
+      "norm_k4": 128,
+      "lstm_k4": 198656,
+      "fc_k4": 16448,
+      "norm_k5": 128,
+      "lstm_k5": 198656,
+      "fc_k5": 16448,
+      "mask_decoder": 1312396
+    }
+  },
+  "train_samples": 9219,
+  "validation_samples": 2353,
+  "test_samples": 824,
+  "checkpoint": "/content/drive/MyDrive/Colab Notebooks/THESIS/checkpoint",
+  "stop_epoch": null,
+  "best_epoch": null,
+  "best_val_loss": null,
+  "training_history": [],
+  "validation_evaluation": null,
+  "test_evaluation": {
+    "overall": {
+      "pesq": {
+        "mean": 3.115,
+        "std": 0.672,
+        "std_across": "recordings"
+      },
+      "stoi": {
+        "mean": 0.946,
+        "std": 0.052,
+        "std_across": "recordings"
+      }
+    },
+    "by_snr": [
+      {
+        "snr": 2.5,
+        "metrics": {
+          "pesq": {
+            "mean": 2.566,
+            "std": 0.657,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.914,
+            "std": 0.063,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "metrics": {
+          "pesq": {
+            "mean": 3.017,
+            "std": 0.585,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.945,
+            "std": 0.045,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "metrics": {
+          "pesq": {
+            "mean": 3.283,
+            "std": 0.525,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.957,
+            "std": 0.039,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "metrics": {
+          "pesq": {
+            "mean": 3.6,
+            "std": 0.424,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.967,
+            "std": 0.04,
+            "std_across": "recordings"
+          }
+        }
+      }
+    ],
+    "by_noise_type": [
+      {
+        "noise_type": "bus",
+        "metrics": {
+          "pesq": {
+            "mean": 3.421,
+            "std": 0.467,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.964,
+            "std": 0.04,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "noise_type": "cafe",
+        "metrics": {
+          "pesq": {
+            "mean": 2.634,
+            "std": 0.654,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.921,
+            "std": 0.059,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "noise_type": "living",
+        "metrics": {
+          "pesq": {
+            "mean": 2.868,
+            "std": 0.658,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.937,
+            "std": 0.047,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "noise_type": "office",
+        "metrics": {
+          "pesq": {
+            "mean": 3.647,
+            "std": 0.424,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.966,
+            "std": 0.049,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "noise_type": "psquare",
+        "metrics": {
+          "pesq": {
+            "mean": 3.008,
+            "std": 0.563,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.942,
+            "std": 0.047,
+            "std_across": "recordings"
+          }
+        }
+      }
+    ],
+    "by_snr_noise_type": [
+      {
+        "snr": 2.5,
+        "noise_type": "bus",
+        "metrics": {
+          "pesq": {
+            "mean": 3.038,
+            "std": 0.485,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.941,
+            "std": 0.056,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "metrics": {
+          "pesq": {
+            "mean": 1.903,
+            "std": 0.366,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.868,
+            "std": 0.057,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 2.5,
+        "noise_type": "living",
+        "metrics": {
+          "pesq": {
+            "mean": 2.182,
+            "std": 0.409,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.901,
+            "std": 0.045,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 2.5,
+        "noise_type": "office",
+        "metrics": {
+          "pesq": {
+            "mean": 3.255,
+            "std": 0.383,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.949,
+            "std": 0.068,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "metrics": {
+          "pesq": {
+            "mean": 2.482,
+            "std": 0.43,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.914,
+            "std": 0.051,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "noise_type": "bus",
+        "metrics": {
+          "pesq": {
+            "mean": 3.409,
+            "std": 0.385,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.971,
+            "std": 0.027,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "metrics": {
+          "pesq": {
+            "mean": 2.501,
+            "std": 0.418,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.919,
+            "std": 0.047,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "noise_type": "living",
+        "metrics": {
+          "pesq": {
+            "mean": 2.745,
+            "std": 0.518,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.936,
+            "std": 0.041,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "noise_type": "office",
+        "metrics": {
+          "pesq": {
+            "mean": 3.576,
+            "std": 0.371,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.957,
+            "std": 0.051,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "metrics": {
+          "pesq": {
+            "mean": 2.854,
+            "std": 0.394,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.942,
+            "std": 0.037,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "noise_type": "bus",
+        "metrics": {
+          "pesq": {
+            "mean": 3.541,
+            "std": 0.336,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.969,
+            "std": 0.032,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "metrics": {
+          "pesq": {
+            "mean": 2.858,
+            "std": 0.38,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.94,
+            "std": 0.041,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "noise_type": "living",
+        "metrics": {
+          "pesq": {
+            "mean": 3.058,
+            "std": 0.491,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.943,
+            "std": 0.045,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "noise_type": "office",
+        "metrics": {
+          "pesq": {
+            "mean": 3.779,
+            "std": 0.282,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.975,
+            "std": 0.027,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "metrics": {
+          "pesq": {
+            "mean": 3.172,
+            "std": 0.491,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.959,
+            "std": 0.038,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "noise_type": "bus",
+        "metrics": {
+          "pesq": {
+            "mean": 3.714,
+            "std": 0.352,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.976,
+            "std": 0.027,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "metrics": {
+          "pesq": {
+            "mean": 3.29,
+            "std": 0.464,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.957,
+            "std": 0.047,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "noise_type": "living",
+        "metrics": {
+          "pesq": {
+            "mean": 3.518,
+            "std": 0.339,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.968,
+            "std": 0.03,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "noise_type": "office",
+        "metrics": {
+          "pesq": {
+            "mean": 3.965,
+            "std": 0.287,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.982,
+            "std": 0.033,
+            "std_across": "recordings"
+          }
+        }
+      },
+      {
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "metrics": {
+          "pesq": {
+            "mean": 3.516,
+            "std": 0.327,
+            "std_across": "recordings"
+          },
+          "stoi": {
+            "mean": 0.954,
+            "std": 0.049,
+            "std_across": "recordings"
+          }
+        }
+      }
+    ],
+    "efficiency": {
+      "parameters": {
+        "total": 2963024,
+        "trainable": 2963024
+      },
+      "inference_time_seconds": {
+        "total": 31.926,
+        "mean": 0.039,
+        "std": 0.028,
+        "std_across": "recordings",
+        "n_samples": 824
+      },
+      "real_time_factor": {
+        "mean": 0.016,
+        "std": 0.013,
+        "std_across": "recordings",
+        "n_samples": 824
+      }
+    },
+    "per_sample": [
+      {
+        "sample_id": "p257_001",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.1978402137756348,
+        "stoi": 0.9341717306453011
+      },
+      {
+        "sample_id": "p257_002",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 2.7700555324554443,
+        "stoi": 0.9708504051683561
+      },
+      {
+        "sample_id": "p257_003",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.2650699615478516,
+        "stoi": 0.9773453986608593
+      },
+      {
+        "sample_id": "p257_004",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.6558074951171875,
+        "stoi": 0.9688020198355007
+      },
+      {
+        "sample_id": "p257_006",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.5604419708251953,
+        "stoi": 0.981973854683705
+      },
+      {
+        "sample_id": "p257_007",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.2313640117645264,
+        "stoi": 0.932604464758795
+      },
+      {
+        "sample_id": "p257_008",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.2263777256011963,
+        "stoi": 0.9369621448784967
+      },
+      {
+        "sample_id": "p257_009",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.4529979228973389,
+        "stoi": 0.8769713990426495
+      },
+      {
+        "sample_id": "p257_010",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.6955690383911133,
+        "stoi": 0.9839791146095539
+      },
+      {
+        "sample_id": "p257_011",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.6921422481536865,
+        "stoi": 0.9932888377657733
+      },
+      {
+        "sample_id": "p257_012",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.355882167816162,
+        "stoi": 0.9791407955007351
+      },
+      {
+        "sample_id": "p257_013",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.878692865371704,
+        "stoi": 0.9077714266998637
+      },
+      {
+        "sample_id": "p257_014",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.923391580581665,
+        "stoi": 0.995791074329391
+      },
+      {
+        "sample_id": "p257_015",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.124228000640869,
+        "stoi": 0.9969830420724882
+      },
+      {
+        "sample_id": "p257_016",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.2731220722198486,
+        "stoi": 0.9906489267331418
+      },
+      {
+        "sample_id": "p257_017",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.058087110519409,
+        "stoi": 0.9806825545743431
+      },
+      {
+        "sample_id": "p257_018",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.8876919746398926,
+        "stoi": 0.9913810097216458
+      },
+      {
+        "sample_id": "p257_019",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.3976898193359375,
+        "stoi": 0.9911227025474283
+      },
+      {
+        "sample_id": "p257_020",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.6886181831359863,
+        "stoi": 0.9426903503049539
+      },
+      {
+        "sample_id": "p257_022",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.2258553504943848,
+        "stoi": 0.9601421026725523
+      },
+      {
+        "sample_id": "p257_023",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.5723090171813965,
+        "stoi": 0.9961802421576019
+      },
+      {
+        "sample_id": "p257_024",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 4.099656105041504,
+        "stoi": 0.9970659910415456
+      },
+      {
+        "sample_id": "p257_025",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.641427516937256,
+        "stoi": 0.9892092332303521
+      },
+      {
+        "sample_id": "p257_026",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.0408947467803955,
+        "stoi": 0.9599978386476077
+      },
+      {
+        "sample_id": "p257_027",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.2993674278259277,
+        "stoi": 0.9822113810092697
+      },
+      {
+        "sample_id": "p257_028",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.373783588409424,
+        "stoi": 0.9383817502191825
+      },
+      {
+        "sample_id": "p257_029",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.217543363571167,
+        "stoi": 0.8844123798028657
+      },
+      {
+        "sample_id": "p257_030",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.321272134780884,
+        "stoi": 0.9412182093367424
+      },
+      {
+        "sample_id": "p257_031",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.2339627742767334,
+        "stoi": 0.9000957046952973
+      },
+      {
+        "sample_id": "p257_032",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.2819836139678955,
+        "stoi": 0.9776744032862887
+      },
+      {
+        "sample_id": "p257_033",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.9579637050628662,
+        "stoi": 0.8813888970433283
+      },
+      {
+        "sample_id": "p257_034",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.3114330768585205,
+        "stoi": 0.9322840124040717
+      },
+      {
+        "sample_id": "p257_035",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.7530856132507324,
+        "stoi": 0.998711550350723
+      },
+      {
+        "sample_id": "p257_036",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.84359073638916,
+        "stoi": 0.9900499583534922
+      },
+      {
+        "sample_id": "p257_037",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.1117630004882812,
+        "stoi": 0.9820051349600961
+      },
+      {
+        "sample_id": "p257_038",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.2917182445526123,
+        "stoi": 0.9872696615654194
+      },
+      {
+        "sample_id": "p257_039",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.7951996326446533,
+        "stoi": 0.9863410023228878
+      },
+      {
+        "sample_id": "p257_040",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.2296595573425293,
+        "stoi": 0.9831509036905075
+      },
+      {
+        "sample_id": "p257_041",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.1009654998779297,
+        "stoi": 0.9408645128833715
+      },
+      {
+        "sample_id": "p257_042",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.244605541229248,
+        "stoi": 0.8142553663658904
+      },
+      {
+        "sample_id": "p257_043",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.781139373779297,
+        "stoi": 0.9827215514931665
+      },
+      {
+        "sample_id": "p257_044",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.288609743118286,
+        "stoi": 0.9517357866482004
+      },
+      {
+        "sample_id": "p257_045",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.93225359916687,
+        "stoi": 0.9756955876478522
+      },
+      {
+        "sample_id": "p257_046",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.626025676727295,
+        "stoi": 0.9051988762315648
+      },
+      {
+        "sample_id": "p257_047",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.2972183227539062,
+        "stoi": 0.9640832783710996
+      },
+      {
+        "sample_id": "p257_048",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.1789722442626953,
+        "stoi": 0.9750416114960002
+      },
+      {
+        "sample_id": "p257_049",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.865558624267578,
+        "stoi": 0.9707564311445138
+      },
+      {
+        "sample_id": "p257_050",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.50045907497406,
+        "stoi": 0.7453384046370038
+      },
+      {
+        "sample_id": "p257_051",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.926720380783081,
+        "stoi": 0.9974314110428554
+      },
+      {
+        "sample_id": "p257_052",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.8141238689422607,
+        "stoi": 0.9294248917022925
+      },
+      {
+        "sample_id": "p257_053",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.9340510368347168,
+        "stoi": 0.9504406569221416
+      },
+      {
+        "sample_id": "p257_054",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.3825910091400146,
+        "stoi": 0.8855202379888077
+      },
+      {
+        "sample_id": "p257_055",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.8466956615448,
+        "stoi": 0.9910444893915771
+      },
+      {
+        "sample_id": "p257_056",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.720705032348633,
+        "stoi": 0.9774765318753088
+      },
+      {
+        "sample_id": "p257_057",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.9658422470092773,
+        "stoi": 0.9928921575844274
+      },
+      {
+        "sample_id": "p257_058",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.227816581726074,
+        "stoi": 0.9736978814635997
+      },
+      {
+        "sample_id": "p257_059",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 2.4657702445983887,
+        "stoi": 0.9886381096616579
+      },
+      {
+        "sample_id": "p257_060",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.824176549911499,
+        "stoi": 0.9040438315607789
+      },
+      {
+        "sample_id": "p257_061",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.5105786323547363,
+        "stoi": 0.9186351586703541
+      },
+      {
+        "sample_id": "p257_062",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.789255380630493,
+        "stoi": 0.9493045248285091
+      },
+      {
+        "sample_id": "p257_063",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 2.7865052223205566,
+        "stoi": 0.9472493986932661
+      },
+      {
+        "sample_id": "p257_064",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.6478307247161865,
+        "stoi": 0.965495925992975
+      },
+      {
+        "sample_id": "p257_065",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.2957518100738525,
+        "stoi": 0.9782809368626597
+      },
+      {
+        "sample_id": "p257_066",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.244349718093872,
+        "stoi": 0.9621523856566074
+      },
+      {
+        "sample_id": "p257_067",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 1.794723391532898,
+        "stoi": 0.9616732270612339
+      },
+      {
+        "sample_id": "p257_068",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.2393386363983154,
+        "stoi": 0.959663303386043
+      },
+      {
+        "sample_id": "p257_069",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 1.643059253692627,
+        "stoi": 0.8256898958628177
+      },
+      {
+        "sample_id": "p257_070",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.488124132156372,
+        "stoi": 0.8481603495481578
+      },
+      {
+        "sample_id": "p257_071",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.648815870285034,
+        "stoi": 0.9875480434494986
+      },
+      {
+        "sample_id": "p257_072",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.0406460762023926,
+        "stoi": 0.9637327421988785
+      },
+      {
+        "sample_id": "p257_073",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.1696267127990723,
+        "stoi": 0.9713369918991275
+      },
+      {
+        "sample_id": "p257_074",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.3224408626556396,
+        "stoi": 0.9136946671727895
+      },
+      {
+        "sample_id": "p257_075",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.140827655792236,
+        "stoi": 0.9899090828699921
+      },
+      {
+        "sample_id": "p257_076",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.732585906982422,
+        "stoi": 0.9655260465619461
+      },
+      {
+        "sample_id": "p257_077",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.5332894325256348,
+        "stoi": 0.9609837002817071
+      },
+      {
+        "sample_id": "p257_078",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.86367130279541,
+        "stoi": 0.9853961379173639
+      },
+      {
+        "sample_id": "p257_079",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.5555737018585205,
+        "stoi": 0.9808653380478389
+      },
+      {
+        "sample_id": "p257_080",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.400529146194458,
+        "stoi": 0.9824756429959326
+      },
+      {
+        "sample_id": "p257_081",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.504626750946045,
+        "stoi": 0.8412736520202401
+      },
+      {
+        "sample_id": "p257_082",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.7437562942504883,
+        "stoi": 0.9367072223855256
+      },
+      {
+        "sample_id": "p257_083",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.132609844207764,
+        "stoi": 0.9974434036657563
+      },
+      {
+        "sample_id": "p257_084",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.769436836242676,
+        "stoi": 0.9904684848769864
+      },
+      {
+        "sample_id": "p257_085",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.875990390777588,
+        "stoi": 0.9399193454660563
+      },
+      {
+        "sample_id": "p257_086",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.830904483795166,
+        "stoi": 0.9516991392179984
+      },
+      {
+        "sample_id": "p257_087",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 1.8694944381713867,
+        "stoi": 0.8708281163324804
+      },
+      {
+        "sample_id": "p257_088",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.9374032020568848,
+        "stoi": 0.9686230331545154
+      },
+      {
+        "sample_id": "p257_089",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.790717601776123,
+        "stoi": 0.9548081240568764
+      },
+      {
+        "sample_id": "p257_090",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.2878528833389282,
+        "stoi": 0.7271099108176841
+      },
+      {
+        "sample_id": "p257_091",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.5530214309692383,
+        "stoi": 0.983144441908654
+      },
+      {
+        "sample_id": "p257_092",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.827491521835327,
+        "stoi": 0.798174712039996
+      },
+      {
+        "sample_id": "p257_093",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.266669273376465,
+        "stoi": 0.9260277818565694
+      },
+      {
+        "sample_id": "p257_094",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.025479793548584,
+        "stoi": 0.749303594823248
+      },
+      {
+        "sample_id": "p257_095",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.217411041259766,
+        "stoi": 0.9878271592597142
+      },
+      {
+        "sample_id": "p257_096",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.101479530334473,
+        "stoi": 0.9524018301250656
+      },
+      {
+        "sample_id": "p257_097",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.5145297050476074,
+        "stoi": 0.9730929484850518
+      },
+      {
+        "sample_id": "p257_098",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.6514995098114014,
+        "stoi": 0.8232270453140895
+      },
+      {
+        "sample_id": "p257_099",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.7510509490966797,
+        "stoi": 0.9837878373575621
+      },
+      {
+        "sample_id": "p257_100",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.6995317935943604,
+        "stoi": 0.8870489301973883
+      },
+      {
+        "sample_id": "p257_101",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.9313650131225586,
+        "stoi": 0.9653702535365961
+      },
+      {
+        "sample_id": "p257_102",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.81380295753479,
+        "stoi": 0.9011240500332656
+      },
+      {
+        "sample_id": "p257_103",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.857588768005371,
+        "stoi": 0.9860073325262958
+      },
+      {
+        "sample_id": "p257_104",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.7565736770629883,
+        "stoi": 0.955900939368089
+      },
+      {
+        "sample_id": "p257_105",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.5268049240112305,
+        "stoi": 0.9183378170329475
+      },
+      {
+        "sample_id": "p257_106",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.8951871395111084,
+        "stoi": 0.9879881800114181
+      },
+      {
+        "sample_id": "p257_107",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.081336498260498,
+        "stoi": 0.9586193245366564
+      },
+      {
+        "sample_id": "p257_108",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8876190185546875,
+        "stoi": 0.9435586107901796
+      },
+      {
+        "sample_id": "p257_109",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.8011395931243896,
+        "stoi": 0.976602077527654
+      },
+      {
+        "sample_id": "p257_110",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.9132776260375977,
+        "stoi": 0.8338762473709264
+      },
+      {
+        "sample_id": "p257_111",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 2.70782208442688,
+        "stoi": 0.920076713604664
+      },
+      {
+        "sample_id": "p257_112",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.258711814880371,
+        "stoi": 0.9731226926032464
+      },
+      {
+        "sample_id": "p257_113",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.3949406147003174,
+        "stoi": 0.8704112421084023
+      },
+      {
+        "sample_id": "p257_114",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.6492669582366943,
+        "stoi": 0.8460816373205061
+      },
+      {
+        "sample_id": "p257_115",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.959015369415283,
+        "stoi": 0.9956886571337458
+      },
+      {
+        "sample_id": "p257_116",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.8392748832702637,
+        "stoi": 0.9968372031636481
+      },
+      {
+        "sample_id": "p257_117",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 2.988924980163574,
+        "stoi": 0.9681274196021534
+      },
+      {
+        "sample_id": "p257_118",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.6539855003356934,
+        "stoi": 0.993123662567952
+      },
+      {
+        "sample_id": "p257_119",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.735201120376587,
+        "stoi": 0.9344172985187982
+      },
+      {
+        "sample_id": "p257_120",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.4917922019958496,
+        "stoi": 0.9346667579763132
+      },
+      {
+        "sample_id": "p257_121",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.5056238174438477,
+        "stoi": 0.9260180399487858
+      },
+      {
+        "sample_id": "p257_122",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.9689900875091553,
+        "stoi": 0.8931855864216289
+      },
+      {
+        "sample_id": "p257_123",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.066469669342041,
+        "stoi": 0.99876118077051
+      },
+      {
+        "sample_id": "p257_124",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.392421007156372,
+        "stoi": 0.9611760939719927
+      },
+      {
+        "sample_id": "p257_125",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.6683387756347656,
+        "stoi": 0.8600272555709456
+      },
+      {
+        "sample_id": "p257_126",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.2700729370117188,
+        "stoi": 0.9293325000616076
+      },
+      {
+        "sample_id": "p257_127",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.6277549266815186,
+        "stoi": 0.9797412806896079
+      },
+      {
+        "sample_id": "p257_128",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.042865037918091,
+        "stoi": 0.9562581402782013
+      },
+      {
+        "sample_id": "p257_129",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.303201675415039,
+        "stoi": 0.8663297950801505
+      },
+      {
+        "sample_id": "p257_130",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.4828168153762817,
+        "stoi": 0.8449563424086252
+      },
+      {
+        "sample_id": "p257_131",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.549773693084717,
+        "stoi": 0.9690991885982424
+      },
+      {
+        "sample_id": "p257_132",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.2416980266571045,
+        "stoi": 0.9523074779186458
+      },
+      {
+        "sample_id": "p257_133",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.2431514263153076,
+        "stoi": 0.9530009480707289
+      },
+      {
+        "sample_id": "p257_135",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.5631346702575684,
+        "stoi": 0.9559544853286616
+      },
+      {
+        "sample_id": "p257_136",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.19179630279541,
+        "stoi": 0.9949192637365649
+      },
+      {
+        "sample_id": "p257_137",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.5681703090667725,
+        "stoi": 0.9741160771595707
+      },
+      {
+        "sample_id": "p257_138",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.699723958969116,
+        "stoi": 0.9561577132114591
+      },
+      {
+        "sample_id": "p257_139",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.868068218231201,
+        "stoi": 0.851769079609745
+      },
+      {
+        "sample_id": "p257_140",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 2.999784469604492,
+        "stoi": 0.8817477585706893
+      },
+      {
+        "sample_id": "p257_141",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.131765604019165,
+        "stoi": 0.9676062639878592
+      },
+      {
+        "sample_id": "p257_142",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.0227248668670654,
+        "stoi": 0.9563600011470731
+      },
+      {
+        "sample_id": "p257_143",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.235412836074829,
+        "stoi": 0.8777691757749679
+      },
+      {
+        "sample_id": "p257_144",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.8200249671936035,
+        "stoi": 0.9961333113706823
+      },
+      {
+        "sample_id": "p257_145",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.6094021797180176,
+        "stoi": 0.9846884828516335
+      },
+      {
+        "sample_id": "p257_146",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.3128609657287598,
+        "stoi": 0.9792532193340089
+      },
+      {
+        "sample_id": "p257_147",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.6995463371276855,
+        "stoi": 0.9584102690406929
+      },
+      {
+        "sample_id": "p257_148",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.4914052486419678,
+        "stoi": 0.9901521298221369
+      },
+      {
+        "sample_id": "p257_149",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.6743435859680176,
+        "stoi": 0.9458872276767475
+      },
+      {
+        "sample_id": "p257_150",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.3008203506469727,
+        "stoi": 0.8597003960799324
+      },
+      {
+        "sample_id": "p257_151",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.297179937362671,
+        "stoi": 0.7883166252663115
+      },
+      {
+        "sample_id": "p257_152",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.760164976119995,
+        "stoi": 0.9639687764662914
+      },
+      {
+        "sample_id": "p257_153",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.2080252170562744,
+        "stoi": 0.9595168189578973
+      },
+      {
+        "sample_id": "p257_154",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.8521870374679565,
+        "stoi": 0.8974709041844443
+      },
+      {
+        "sample_id": "p257_155",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.0402495861053467,
+        "stoi": 0.9088424891192034
+      },
+      {
+        "sample_id": "p257_156",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.358438014984131,
+        "stoi": 0.9985089306674874
+      },
+      {
+        "sample_id": "p257_157",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.8222196102142334,
+        "stoi": 0.9909883604291926
+      },
+      {
+        "sample_id": "p257_158",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.988882303237915,
+        "stoi": 0.9740947463573917
+      },
+      {
+        "sample_id": "p257_159",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.1689486503601074,
+        "stoi": 0.9655810218331868
+      },
+      {
+        "sample_id": "p257_160",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.6107189655303955,
+        "stoi": 0.9872290753413085
+      },
+      {
+        "sample_id": "p257_161",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.655369997024536,
+        "stoi": 0.9760075380594815
+      },
+      {
+        "sample_id": "p257_162",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.2720236778259277,
+        "stoi": 0.9694365962246243
+      },
+      {
+        "sample_id": "p257_163",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.0790116786956787,
+        "stoi": 0.8978627843009515
+      },
+      {
+        "sample_id": "p257_164",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.8983500003814697,
+        "stoi": 0.9950263986713163
+      },
+      {
+        "sample_id": "p257_165",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 4.016160488128662,
+        "stoi": 0.9863749575880919
+      },
+      {
+        "sample_id": "p257_166",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.536806344985962,
+        "stoi": 0.9564422807126974
+      },
+      {
+        "sample_id": "p257_167",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.9196794033050537,
+        "stoi": 0.9271012901299623
+      },
+      {
+        "sample_id": "p257_168",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.6348657608032227,
+        "stoi": 0.9869162172406518
+      },
+      {
+        "sample_id": "p257_169",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.923574447631836,
+        "stoi": 0.9597380677907849
+      },
+      {
+        "sample_id": "p257_170",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.5935964584350586,
+        "stoi": 0.9184438473112309
+      },
+      {
+        "sample_id": "p257_171",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.0229737758636475,
+        "stoi": 0.8754129666745752
+      },
+      {
+        "sample_id": "p257_172",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 2.8909642696380615,
+        "stoi": 0.9649290661737739
+      },
+      {
+        "sample_id": "p257_173",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.833533763885498,
+        "stoi": 0.94116916002825
+      },
+      {
+        "sample_id": "p257_174",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.469430446624756,
+        "stoi": 0.9589686791932125
+      },
+      {
+        "sample_id": "p257_175",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.6667044162750244,
+        "stoi": 0.9152264125106374
+      },
+      {
+        "sample_id": "p257_176",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.283891201019287,
+        "stoi": 0.9980730810066409
+      },
+      {
+        "sample_id": "p257_177",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.9757473468780518,
+        "stoi": 0.9839560933894222
+      },
+      {
+        "sample_id": "p257_178",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8922224044799805,
+        "stoi": 0.9956388223756072
+      },
+      {
+        "sample_id": "p257_179",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.7439987659454346,
+        "stoi": 0.9706184969022114
+      },
+      {
+        "sample_id": "p257_180",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.0968754291534424,
+        "stoi": 0.8330217024669916
+      },
+      {
+        "sample_id": "p257_181",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 1.5505417585372925,
+        "stoi": 0.966800919924637
+      },
+      {
+        "sample_id": "p257_182",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.411254405975342,
+        "stoi": 0.9667722349092411
+      },
+      {
+        "sample_id": "p257_183",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.946898341178894,
+        "stoi": 0.7853270912913001
+      },
+      {
+        "sample_id": "p257_184",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.766366720199585,
+        "stoi": 0.9979127451582248
+      },
+      {
+        "sample_id": "p257_185",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.749765157699585,
+        "stoi": 0.991725319408876
+      },
+      {
+        "sample_id": "p257_186",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.619253635406494,
+        "stoi": 0.9889499060145238
+      },
+      {
+        "sample_id": "p257_187",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.638504981994629,
+        "stoi": 0.9776498117104483
+      },
+      {
+        "sample_id": "p257_188",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 2.8184452056884766,
+        "stoi": 0.9565827205622678
+      },
+      {
+        "sample_id": "p257_189",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.272951126098633,
+        "stoi": 0.9657789940286566
+      },
+      {
+        "sample_id": "p257_190",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 1.7849903106689453,
+        "stoi": 0.8396901634996592
+      },
+      {
+        "sample_id": "p257_191",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.9273788928985596,
+        "stoi": 0.8813565377676145
+      },
+      {
+        "sample_id": "p257_192",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.7190399169921875,
+        "stoi": 0.9653949693112837
+      },
+      {
+        "sample_id": "p257_193",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.477898597717285,
+        "stoi": 0.9636424883680765
+      },
+      {
+        "sample_id": "p257_194",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.054361343383789,
+        "stoi": 0.9606010398177116
+      },
+      {
+        "sample_id": "p257_195",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.8157093524932861,
+        "stoi": 0.8930530537924078
+      },
+      {
+        "sample_id": "p257_196",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.859590768814087,
+        "stoi": 0.9968795007902078
+      },
+      {
+        "sample_id": "p257_197",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.22537899017334,
+        "stoi": 0.9063177748182667
+      },
+      {
+        "sample_id": "p257_198",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8178577423095703,
+        "stoi": 0.9900449550801925
+      },
+      {
+        "sample_id": "p257_199",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.995161294937134,
+        "stoi": 0.6175316658452671
+      },
+      {
+        "sample_id": "p257_200",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.470402479171753,
+        "stoi": 0.9851899460291187
+      },
+      {
+        "sample_id": "p257_201",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.2641549110412598,
+        "stoi": 0.9441920231311058
+      },
+      {
+        "sample_id": "p257_202",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.380277395248413,
+        "stoi": 0.9428788902349265
+      },
+      {
+        "sample_id": "p257_203",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.7756335735321045,
+        "stoi": 0.8690215145521749
+      },
+      {
+        "sample_id": "p257_204",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.870818614959717,
+        "stoi": 0.98053654986972
+      },
+      {
+        "sample_id": "p257_205",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 4.0389018058776855,
+        "stoi": 0.9264451510235165
+      },
+      {
+        "sample_id": "p257_206",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.803574323654175,
+        "stoi": 0.957045993637268
+      },
+      {
+        "sample_id": "p257_207",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.813063383102417,
+        "stoi": 0.9591414937009164
+      },
+      {
+        "sample_id": "p257_208",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 2.966451644897461,
+        "stoi": 0.8395310281566667
+      },
+      {
+        "sample_id": "p257_209",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.3633856773376465,
+        "stoi": 0.8936665898868097
+      },
+      {
+        "sample_id": "p257_210",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.378472328186035,
+        "stoi": 0.8792902483398696
+      },
+      {
+        "sample_id": "p257_211",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.3673772811889648,
+        "stoi": 0.8071965103068783
+      },
+      {
+        "sample_id": "p257_212",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.3792662620544434,
+        "stoi": 0.9867656160791802
+      },
+      {
+        "sample_id": "p257_213",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.7841930389404297,
+        "stoi": 0.9179917018265044
+      },
+      {
+        "sample_id": "p257_214",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.706713080406189,
+        "stoi": 0.8405792059830801
+      },
+      {
+        "sample_id": "p257_215",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.2334461212158203,
+        "stoi": 0.8635192273501303
+      },
+      {
+        "sample_id": "p257_216",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.7092137336730957,
+        "stoi": 0.9941155277576949
+      },
+      {
+        "sample_id": "p257_217",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.6313230991363525,
+        "stoi": 0.9910444118286801
+      },
+      {
+        "sample_id": "p257_218",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.0512290000915527,
+        "stoi": 0.9591282289351559
+      },
+      {
+        "sample_id": "p257_219",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.68953537940979,
+        "stoi": 0.97499133786053
+      },
+      {
+        "sample_id": "p257_220",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.2730231285095215,
+        "stoi": 0.9359191743594933
+      },
+      {
+        "sample_id": "p257_221",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.596461534500122,
+        "stoi": 0.973804837958117
+      },
+      {
+        "sample_id": "p257_222",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.247659206390381,
+        "stoi": 0.9294965849935091
+      },
+      {
+        "sample_id": "p257_223",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.0096468925476074,
+        "stoi": 0.955674697670308
+      },
+      {
+        "sample_id": "p257_224",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.9670581817626953,
+        "stoi": 0.9995667622603288
+      },
+      {
+        "sample_id": "p257_225",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.754746437072754,
+        "stoi": 0.9904354537047149
+      },
+      {
+        "sample_id": "p257_226",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.404656410217285,
+        "stoi": 0.9478111323417018
+      },
+      {
+        "sample_id": "p257_227",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.7381832599639893,
+        "stoi": 0.8751015331269928
+      },
+      {
+        "sample_id": "p257_228",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.8804800510406494,
+        "stoi": 0.8711414906751698
+      },
+      {
+        "sample_id": "p257_229",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.5524723529815674,
+        "stoi": 0.8753904454956638
+      },
+      {
+        "sample_id": "p257_230",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.35001802444458,
+        "stoi": 0.9151767458694676
+      },
+      {
+        "sample_id": "p257_231",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.9375931024551392,
+        "stoi": 0.8992273278787712
+      },
+      {
+        "sample_id": "p257_232",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.3860321044921875,
+        "stoi": 0.980830984904812
+      },
+      {
+        "sample_id": "p257_233",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.6332809925079346,
+        "stoi": 0.9444704808869202
+      },
+      {
+        "sample_id": "p257_234",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.571122169494629,
+        "stoi": 0.9334135883110912
+      },
+      {
+        "sample_id": "p257_235",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.609362006187439,
+        "stoi": 0.9246658238495411
+      },
+      {
+        "sample_id": "p257_236",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.2718706130981445,
+        "stoi": 0.9709479189127876
+      },
+      {
+        "sample_id": "p257_237",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.9949183464050293,
+        "stoi": 0.9918421552649308
+      },
+      {
+        "sample_id": "p257_238",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.69978404045105,
+        "stoi": 0.973340071934244
+      },
+      {
+        "sample_id": "p257_239",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.2082571983337402,
+        "stoi": 0.9593302434701017
+      },
+      {
+        "sample_id": "p257_240",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.4154577255249023,
+        "stoi": 0.9275663970402611
+      },
+      {
+        "sample_id": "p257_241",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.229508638381958,
+        "stoi": 0.983467865784449
+      },
+      {
+        "sample_id": "p257_242",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.8918440341949463,
+        "stoi": 0.9380925874519797
+      },
+      {
+        "sample_id": "p257_243",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.3230881690979004,
+        "stoi": 0.9342394173787969
+      },
+      {
+        "sample_id": "p257_244",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.902682065963745,
+        "stoi": 0.996161467484249
+      },
+      {
+        "sample_id": "p257_245",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.6824941635131836,
+        "stoi": 0.9818748685858923
+      },
+      {
+        "sample_id": "p257_246",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.084667682647705,
+        "stoi": 0.9642119787057584
+      },
+      {
+        "sample_id": "p257_247",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.902120351791382,
+        "stoi": 0.9194639958387822
+      },
+      {
+        "sample_id": "p257_248",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.761898994445801,
+        "stoi": 0.9902213702403183
+      },
+      {
+        "sample_id": "p257_249",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.159036159515381,
+        "stoi": 0.9587484789087993
+      },
+      {
+        "sample_id": "p257_250",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.827786922454834,
+        "stoi": 0.9587204643013818
+      },
+      {
+        "sample_id": "p257_251",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.7645469903945923,
+        "stoi": 0.9341773572223029
+      },
+      {
+        "sample_id": "p257_252",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.2070040702819824,
+        "stoi": 0.9419648266725619
+      },
+      {
+        "sample_id": "p257_253",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.4290194511413574,
+        "stoi": 0.9415648676152648
+      },
+      {
+        "sample_id": "p257_254",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.1801693439483643,
+        "stoi": 0.9276769805067565
+      },
+      {
+        "sample_id": "p257_255",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.2609949111938477,
+        "stoi": 0.8591596897600449
+      },
+      {
+        "sample_id": "p257_256",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.108624458312988,
+        "stoi": 0.9907443233092392
+      },
+      {
+        "sample_id": "p257_257",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.5204477310180664,
+        "stoi": 0.9804907367781972
+      },
+      {
+        "sample_id": "p257_258",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.747195243835449,
+        "stoi": 0.9740902277772117
+      },
+      {
+        "sample_id": "p257_259",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.553234338760376,
+        "stoi": 0.8654372790642431
+      },
+      {
+        "sample_id": "p257_260",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.325641632080078,
+        "stoi": 0.9081748607822452
+      },
+      {
+        "sample_id": "p257_261",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.257141351699829,
+        "stoi": 0.9845991005342445
+      },
+      {
+        "sample_id": "p257_262",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.227496385574341,
+        "stoi": 0.9810938227329752
+      },
+      {
+        "sample_id": "p257_263",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.6039702892303467,
+        "stoi": 0.8488558542697484
+      },
+      {
+        "sample_id": "p257_264",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.5876753330230713,
+        "stoi": 0.9557191326200989
+      },
+      {
+        "sample_id": "p257_265",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.631823778152466,
+        "stoi": 0.9952641848979051
+      },
+      {
+        "sample_id": "p257_266",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.081087827682495,
+        "stoi": 0.9798741678254848
+      },
+      {
+        "sample_id": "p257_267",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.566868543624878,
+        "stoi": 0.9029824574354667
+      },
+      {
+        "sample_id": "p257_268",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 2.9546477794647217,
+        "stoi": 0.9014713748560313
+      },
+      {
+        "sample_id": "p257_269",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.0914838314056396,
+        "stoi": 0.9500591870341244
+      },
+      {
+        "sample_id": "p257_270",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 1.9789884090423584,
+        "stoi": 0.8300019948203403
+      },
+      {
+        "sample_id": "p257_271",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.7667124271392822,
+        "stoi": 0.9000304176167958
+      },
+      {
+        "sample_id": "p257_272",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.2626750469207764,
+        "stoi": 0.9411098052364418
+      },
+      {
+        "sample_id": "p257_273",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.5700409412384033,
+        "stoi": 0.9402138653089717
+      },
+      {
+        "sample_id": "p257_274",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.8931608200073242,
+        "stoi": 0.8661617791851023
+      },
+      {
+        "sample_id": "p257_275",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.329756259918213,
+        "stoi": 0.9313443114966184
+      },
+      {
+        "sample_id": "p257_276",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 2.9761619567871094,
+        "stoi": 0.8170604528610059
+      },
+      {
+        "sample_id": "p257_277",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.5491228103637695,
+        "stoi": 0.9929964145151645
+      },
+      {
+        "sample_id": "p257_278",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.403439998626709,
+        "stoi": 0.9655858323862963
+      },
+      {
+        "sample_id": "p257_279",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.5525686740875244,
+        "stoi": 0.9927184590036005
+      },
+      {
+        "sample_id": "p257_280",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.6328177452087402,
+        "stoi": 0.9825057514228989
+      },
+      {
+        "sample_id": "p257_281",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.5643808841705322,
+        "stoi": 0.9341924228515113
+      },
+      {
+        "sample_id": "p257_282",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.388195276260376,
+        "stoi": 0.9024765348001538
+      },
+      {
+        "sample_id": "p257_283",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.992743968963623,
+        "stoi": 0.9457959007035334
+      },
+      {
+        "sample_id": "p257_284",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.5472514629364014,
+        "stoi": 0.9866448892918112
+      },
+      {
+        "sample_id": "p257_285",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.5456666946411133,
+        "stoi": 0.9456646986652318
+      },
+      {
+        "sample_id": "p257_286",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.444836139678955,
+        "stoi": 0.9842262547714541
+      },
+      {
+        "sample_id": "p257_287",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.3795664310455322,
+        "stoi": 0.9852038370192725
+      },
+      {
+        "sample_id": "p257_288",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 2.0853779315948486,
+        "stoi": 0.823816896318347
+      },
+      {
+        "sample_id": "p257_289",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.997687578201294,
+        "stoi": 0.9033170393294065
+      },
+      {
+        "sample_id": "p257_290",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.171945333480835,
+        "stoi": 0.9142137239641405
+      },
+      {
+        "sample_id": "p257_291",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.4656906127929688,
+        "stoi": 0.7802457240427079
+      },
+      {
+        "sample_id": "p257_292",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.6698968410491943,
+        "stoi": 0.9633800603991448
+      },
+      {
+        "sample_id": "p257_293",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.8296761512756348,
+        "stoi": 0.8858372995038948
+      },
+      {
+        "sample_id": "p257_294",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.278573513031006,
+        "stoi": 0.9336603544925679
+      },
+      {
+        "sample_id": "p257_295",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.5592539310455322,
+        "stoi": 0.9189225201053681
+      },
+      {
+        "sample_id": "p257_296",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.9690613746643066,
+        "stoi": 0.9799203460927819
+      },
+      {
+        "sample_id": "p257_297",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.7876594066619873,
+        "stoi": 0.9960647787549476
+      },
+      {
+        "sample_id": "p257_298",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.5293235778808594,
+        "stoi": 0.9482009533242894
+      },
+      {
+        "sample_id": "p257_299",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.515113115310669,
+        "stoi": 0.9736906721874956
+      },
+      {
+        "sample_id": "p257_300",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.415006160736084,
+        "stoi": 0.8960036964146375
+      },
+      {
+        "sample_id": "p257_301",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.2317581176757812,
+        "stoi": 0.9172933140358422
+      },
+      {
+        "sample_id": "p257_302",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.773684024810791,
+        "stoi": 0.9837605884827773
+      },
+      {
+        "sample_id": "p257_303",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.3059303760528564,
+        "stoi": 0.8963068078231609
+      },
+      {
+        "sample_id": "p257_304",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.124011993408203,
+        "stoi": 0.9760767683775784
+      },
+      {
+        "sample_id": "p257_305",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 2.975097417831421,
+        "stoi": 0.9263760254452971
+      },
+      {
+        "sample_id": "p257_306",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.529350519180298,
+        "stoi": 0.9917792719537538
+      },
+      {
+        "sample_id": "p257_307",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.571870803833008,
+        "stoi": 0.966230077948292
+      },
+      {
+        "sample_id": "p257_308",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.2167599201202393,
+        "stoi": 0.9691129787410706
+      },
+      {
+        "sample_id": "p257_309",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8588554859161377,
+        "stoi": 0.9349351342999652
+      },
+      {
+        "sample_id": "p257_310",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.370745897293091,
+        "stoi": 0.862186563651924
+      },
+      {
+        "sample_id": "p257_311",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.8991773128509521,
+        "stoi": 0.8567761638489887
+      },
+      {
+        "sample_id": "p257_312",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 2.757692813873291,
+        "stoi": 0.923674578758279
+      },
+      {
+        "sample_id": "p257_313",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 1.6963311433792114,
+        "stoi": 0.9428674187524739
+      },
+      {
+        "sample_id": "p257_314",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.464097261428833,
+        "stoi": 0.9321502608455039
+      },
+      {
+        "sample_id": "p257_315",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.869149088859558,
+        "stoi": 0.8717836243167605
+      },
+      {
+        "sample_id": "p257_316",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.535334587097168,
+        "stoi": 0.9806628764707696
+      },
+      {
+        "sample_id": "p257_317",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.025130748748779,
+        "stoi": 0.9942057202226546
+      },
+      {
+        "sample_id": "p257_318",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.451432228088379,
+        "stoi": 0.9482758421194196
+      },
+      {
+        "sample_id": "p257_319",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.774556875228882,
+        "stoi": 0.9324577457440194
+      },
+      {
+        "sample_id": "p257_320",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.857187032699585,
+        "stoi": 0.9815756557294885
+      },
+      {
+        "sample_id": "p257_321",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.3513622283935547,
+        "stoi": 0.9371035556896207
+      },
+      {
+        "sample_id": "p257_322",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.9587202072143555,
+        "stoi": 0.9620382832552662
+      },
+      {
+        "sample_id": "p257_323",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.518509864807129,
+        "stoi": 0.9081332862464095
+      },
+      {
+        "sample_id": "p257_324",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.194637775421143,
+        "stoi": 0.9962281233571765
+      },
+      {
+        "sample_id": "p257_325",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.655877113342285,
+        "stoi": 0.994630517671844
+      },
+      {
+        "sample_id": "p257_326",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.3172965049743652,
+        "stoi": 0.9913963464817657
+      },
+      {
+        "sample_id": "p257_327",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.942592144012451,
+        "stoi": 0.953595529444281
+      },
+      {
+        "sample_id": "p257_328",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.3390510082244873,
+        "stoi": 0.8675687958810704
+      },
+      {
+        "sample_id": "p257_329",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.5370676517486572,
+        "stoi": 0.9066508925759862
+      },
+      {
+        "sample_id": "p257_330",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.8926308155059814,
+        "stoi": 0.9746725315572372
+      },
+      {
+        "sample_id": "p257_331",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.6530470848083496,
+        "stoi": 0.8698697993015853
+      },
+      {
+        "sample_id": "p257_332",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 2.8030269145965576,
+        "stoi": 0.9564477948246607
+      },
+      {
+        "sample_id": "p257_333",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.369826555252075,
+        "stoi": 0.9843737956428482
+      },
+      {
+        "sample_id": "p257_334",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.5653929710388184,
+        "stoi": 0.8160299458501206
+      },
+      {
+        "sample_id": "p257_335",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.3946049213409424,
+        "stoi": 0.823282106554012
+      },
+      {
+        "sample_id": "p257_336",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.249202251434326,
+        "stoi": 0.9970860927945058
+      },
+      {
+        "sample_id": "p257_337",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.4959590435028076,
+        "stoi": 0.9348575441394823
+      },
+      {
+        "sample_id": "p257_338",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.795358657836914,
+        "stoi": 0.9354702314946853
+      },
+      {
+        "sample_id": "p257_339",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.7794551849365234,
+        "stoi": 0.9905663135279541
+      },
+      {
+        "sample_id": "p257_340",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.660498857498169,
+        "stoi": 0.9916207745429504
+      },
+      {
+        "sample_id": "p257_341",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.1889431476593018,
+        "stoi": 0.9900899096043219
+      },
+      {
+        "sample_id": "p257_342",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.037508010864258,
+        "stoi": 0.9440949120035567
+      },
+      {
+        "sample_id": "p257_343",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.715606212615967,
+        "stoi": 0.9491583487623004
+      },
+      {
+        "sample_id": "p257_344",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.125992298126221,
+        "stoi": 0.9864911023620692
+      },
+      {
+        "sample_id": "p257_345",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 4.0318779945373535,
+        "stoi": 0.9836408648677278
+      },
+      {
+        "sample_id": "p257_346",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.635711193084717,
+        "stoi": 0.9767417355268273
+      },
+      {
+        "sample_id": "p257_347",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.9926259517669678,
+        "stoi": 0.9535090452860832
+      },
+      {
+        "sample_id": "p257_348",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.144425392150879,
+        "stoi": 0.9611077471361734
+      },
+      {
+        "sample_id": "p257_349",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8090732097625732,
+        "stoi": 0.9555220266971987
+      },
+      {
+        "sample_id": "p257_350",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 1.9829849004745483,
+        "stoi": 0.8999728284952418
+      },
+      {
+        "sample_id": "p257_351",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.7645493745803833,
+        "stoi": 0.8979752615193127
+      },
+      {
+        "sample_id": "p257_352",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.8594858646392822,
+        "stoi": 0.972387320204483
+      },
+      {
+        "sample_id": "p257_353",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.5691559314727783,
+        "stoi": 0.9001838273114018
+      },
+      {
+        "sample_id": "p257_354",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.527822971343994,
+        "stoi": 0.8905216964548941
+      },
+      {
+        "sample_id": "p257_355",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.8257246017456055,
+        "stoi": 0.9030563995005074
+      },
+      {
+        "sample_id": "p257_356",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.266414165496826,
+        "stoi": 0.9967838807457519
+      },
+      {
+        "sample_id": "p257_357",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.034754753112793,
+        "stoi": 0.9986055749033281
+      },
+      {
+        "sample_id": "p257_358",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 4.09758996963501,
+        "stoi": 0.9838662352674487
+      },
+      {
+        "sample_id": "p257_359",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.3836936950683594,
+        "stoi": 0.972899580847637
+      },
+      {
+        "sample_id": "p257_360",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.4713492393493652,
+        "stoi": 0.9934563435729552
+      },
+      {
+        "sample_id": "p257_361",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.126556158065796,
+        "stoi": 0.9617219855798279
+      },
+      {
+        "sample_id": "p257_362",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.089989423751831,
+        "stoi": 0.8987518700776186
+      },
+      {
+        "sample_id": "p257_363",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.5674943923950195,
+        "stoi": 0.8919882594939375
+      },
+      {
+        "sample_id": "p257_364",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.076691150665283,
+        "stoi": 0.9984124162131623
+      },
+      {
+        "sample_id": "p257_365",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.356257438659668,
+        "stoi": 0.9836108213637277
+      },
+      {
+        "sample_id": "p257_366",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.6139981746673584,
+        "stoi": 0.993485841874619
+      },
+      {
+        "sample_id": "p257_367",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.7549638748168945,
+        "stoi": 0.9834708830551174
+      },
+      {
+        "sample_id": "p257_368",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.104954719543457,
+        "stoi": 0.9277407385257649
+      },
+      {
+        "sample_id": "p257_369",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.416517734527588,
+        "stoi": 0.957937441016094
+      },
+      {
+        "sample_id": "p257_370",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.366687059402466,
+        "stoi": 0.906888514764762
+      },
+      {
+        "sample_id": "p257_371",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.4090428352355957,
+        "stoi": 0.958843745034139
+      },
+      {
+        "sample_id": "p257_372",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.9417550563812256,
+        "stoi": 0.99434431219014
+      },
+      {
+        "sample_id": "p257_373",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.56758975982666,
+        "stoi": 0.9696804726512973
+      },
+      {
+        "sample_id": "p257_374",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.319991111755371,
+        "stoi": 0.9680987169107902
+      },
+      {
+        "sample_id": "p257_375",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.242140769958496,
+        "stoi": 0.8408027361558539
+      },
+      {
+        "sample_id": "p257_376",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.878429412841797,
+        "stoi": 0.9072699180156615
+      },
+      {
+        "sample_id": "p257_377",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.8905813694000244,
+        "stoi": 0.9407343645797385
+      },
+      {
+        "sample_id": "p257_378",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.3243019580841064,
+        "stoi": 0.8202908653299421
+      },
+      {
+        "sample_id": "p257_379",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.01263165473938,
+        "stoi": 0.9648651946460977
+      },
+      {
+        "sample_id": "p257_380",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.5983593463897705,
+        "stoi": 0.9954988595915782
+      },
+      {
+        "sample_id": "p257_381",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.440333127975464,
+        "stoi": 0.9523418712856045
+      },
+      {
+        "sample_id": "p257_382",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.094257354736328,
+        "stoi": 0.8960555355261844
+      },
+      {
+        "sample_id": "p257_383",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.500960111618042,
+        "stoi": 0.9698476989467283
+      },
+      {
+        "sample_id": "p257_384",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.773864269256592,
+        "stoi": 0.9696050669731853
+      },
+      {
+        "sample_id": "p257_385",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.725910186767578,
+        "stoi": 0.9739803677250632
+      },
+      {
+        "sample_id": "p257_386",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.836127758026123,
+        "stoi": 0.9858212244977214
+      },
+      {
+        "sample_id": "p257_387",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.7509639263153076,
+        "stoi": 0.9033074687448897
+      },
+      {
+        "sample_id": "p257_388",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.6278035640716553,
+        "stoi": 0.9842393066687037
+      },
+      {
+        "sample_id": "p257_389",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.487696409225464,
+        "stoi": 0.9221940072427638
+      },
+      {
+        "sample_id": "p257_390",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.346254348754883,
+        "stoi": 0.9499663260448656
+      },
+      {
+        "sample_id": "p257_391",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.5276763439178467,
+        "stoi": 0.9260633540008592
+      },
+      {
+        "sample_id": "p257_392",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.6631112098693848,
+        "stoi": 0.988710064859894
+      },
+      {
+        "sample_id": "p257_393",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.5348832607269287,
+        "stoi": 0.9710833319180125
+      },
+      {
+        "sample_id": "p257_394",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.0850703716278076,
+        "stoi": 0.9753510799277747
+      },
+      {
+        "sample_id": "p257_395",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.0328543186187744,
+        "stoi": 0.9269341355947561
+      },
+      {
+        "sample_id": "p257_396",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.056807041168213,
+        "stoi": 0.9951553579232408
+      },
+      {
+        "sample_id": "p257_397",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.908153533935547,
+        "stoi": 0.9716523603265033
+      },
+      {
+        "sample_id": "p257_398",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.509402275085449,
+        "stoi": 0.8857587130274945
+      },
+      {
+        "sample_id": "p257_399",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.340827465057373,
+        "stoi": 0.9635435895667207
+      },
+      {
+        "sample_id": "p257_400",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.3119735717773438,
+        "stoi": 0.9263909394458815
+      },
+      {
+        "sample_id": "p257_401",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 1.493965744972229,
+        "stoi": 0.9706311642944132
+      },
+      {
+        "sample_id": "p257_402",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.5856735706329346,
+        "stoi": 0.9897688245690837
+      },
+      {
+        "sample_id": "p257_403",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.0940167903900146,
+        "stoi": 0.9645923757980945
+      },
+      {
+        "sample_id": "p257_404",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.9328410625457764,
+        "stoi": 0.9231324396669662
+      },
+      {
+        "sample_id": "p257_405",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.2780768871307373,
+        "stoi": 0.8871346191120641
+      },
+      {
+        "sample_id": "p257_406",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 4.031336307525635,
+        "stoi": 0.9915792561879929
+      },
+      {
+        "sample_id": "p257_407",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.0414488315582275,
+        "stoi": 0.9813225627732227
+      },
+      {
+        "sample_id": "p257_408",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.0267794132232666,
+        "stoi": 0.9618472470859423
+      },
+      {
+        "sample_id": "p257_409",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.9473938941955566,
+        "stoi": 0.9655380488796413
+      },
+      {
+        "sample_id": "p257_410",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.1737406253814697,
+        "stoi": 0.9671548159962452
+      },
+      {
+        "sample_id": "p257_411",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.5501246452331543,
+        "stoi": 0.926085822516242
+      },
+      {
+        "sample_id": "p257_412",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.601748466491699,
+        "stoi": 0.9784806341229919
+      },
+      {
+        "sample_id": "p257_413",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.8314905166625977,
+        "stoi": 0.9509967430990691
+      },
+      {
+        "sample_id": "p257_414",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.0560243129730225,
+        "stoi": 0.9393268632809867
+      },
+      {
+        "sample_id": "p257_415",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.8966466188430786,
+        "stoi": 0.9101817335687498
+      },
+      {
+        "sample_id": "p257_416",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.9683237075805664,
+        "stoi": 0.9955279904776744
+      },
+      {
+        "sample_id": "p257_417",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.10292911529541,
+        "stoi": 0.9982564895364867
+      },
+      {
+        "sample_id": "p257_418",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.206557273864746,
+        "stoi": 0.9550008175223454
+      },
+      {
+        "sample_id": "p257_419",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.538409471511841,
+        "stoi": 0.9569728570168375
+      },
+      {
+        "sample_id": "p257_420",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.76062273979187,
+        "stoi": 0.9855222550592425
+      },
+      {
+        "sample_id": "p257_421",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.669574022293091,
+        "stoi": 0.8601752854393983
+      },
+      {
+        "sample_id": "p257_422",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.413825511932373,
+        "stoi": 0.9334483150447913
+      },
+      {
+        "sample_id": "p257_423",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.5535476207733154,
+        "stoi": 0.9548391639166818
+      },
+      {
+        "sample_id": "p257_424",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 2.572143077850342,
+        "stoi": 0.9903420681338219
+      },
+      {
+        "sample_id": "p257_425",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.2853763103485107,
+        "stoi": 0.9156581699404648
+      },
+      {
+        "sample_id": "p257_426",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.7587891817092896,
+        "stoi": 0.9119912449719813
+      },
+      {
+        "sample_id": "p257_427",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.3500217199325562,
+        "stoi": 0.7483441351509783
+      },
+      {
+        "sample_id": "p257_428",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.3254318237304688,
+        "stoi": 0.9799512701555742
+      },
+      {
+        "sample_id": "p257_429",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.7722458839416504,
+        "stoi": 0.9365583752466534
+      },
+      {
+        "sample_id": "p257_430",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.8398847579956055,
+        "stoi": 0.9345054045351078
+      },
+      {
+        "sample_id": "p257_431",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.51582407951355,
+        "stoi": 0.9215059154478166
+      },
+      {
+        "sample_id": "p257_432",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8667683601379395,
+        "stoi": 0.8085907807193118
+      },
+      {
+        "sample_id": "p257_433",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.582552671432495,
+        "stoi": 0.9879700600494877
+      },
+      {
+        "sample_id": "p257_434",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.116532802581787,
+        "stoi": 0.8780033586896115
+      },
+      {
+        "sample_id": "p232_001",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 2.9874343872070312,
+        "stoi": 0.9027114215958352
+      },
+      {
+        "sample_id": "p232_002",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.4696438312530518,
+        "stoi": 0.9766646340563722
+      },
+      {
+        "sample_id": "p232_003",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.574422836303711,
+        "stoi": 0.9782862075749678
+      },
+      {
+        "sample_id": "p232_005",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.808527946472168,
+        "stoi": 0.9115800052657995
+      },
+      {
+        "sample_id": "p232_006",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.3521463871002197,
+        "stoi": 0.9638600365111757
+      },
+      {
+        "sample_id": "p232_007",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8127264976501465,
+        "stoi": 0.9508064780405828
+      },
+      {
+        "sample_id": "p232_009",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.0700936317443848,
+        "stoi": 0.9702135440521308
+      },
+      {
+        "sample_id": "p232_010",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.742611050605774,
+        "stoi": 0.8851320304504336
+      },
+      {
+        "sample_id": "p232_011",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.7845406532287598,
+        "stoi": 0.9769569633898525
+      },
+      {
+        "sample_id": "p232_012",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.4700264930725098,
+        "stoi": 0.973308852472092
+      },
+      {
+        "sample_id": "p232_013",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.859463691711426,
+        "stoi": 0.9432032166060061
+      },
+      {
+        "sample_id": "p232_014",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.614075183868408,
+        "stoi": 0.9334652263005068
+      },
+      {
+        "sample_id": "p232_015",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.204161643981934,
+        "stoi": 0.9949053213531357
+      },
+      {
+        "sample_id": "p232_016",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.987518072128296,
+        "stoi": 0.9935026387337188
+      },
+      {
+        "sample_id": "p232_017",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8232920169830322,
+        "stoi": 0.9923246220984542
+      },
+      {
+        "sample_id": "p232_019",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.3554675579071045,
+        "stoi": 0.9811512660247396
+      },
+      {
+        "sample_id": "p232_020",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.865508556365967,
+        "stoi": 0.9691823573279639
+      },
+      {
+        "sample_id": "p232_021",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.5623157024383545,
+        "stoi": 0.9867349657117238
+      },
+      {
+        "sample_id": "p232_022",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.172926902770996,
+        "stoi": 0.9815045494213983
+      },
+      {
+        "sample_id": "p232_023",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.4050209522247314,
+        "stoi": 0.972453628565998
+      },
+      {
+        "sample_id": "p232_024",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.116161823272705,
+        "stoi": 0.9970698999579874
+      },
+      {
+        "sample_id": "p232_025",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.383033275604248,
+        "stoi": 0.9786847629919484
+      },
+      {
+        "sample_id": "p232_027",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.920449733734131,
+        "stoi": 0.9888306844210122
+      },
+      {
+        "sample_id": "p232_028",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.6804299354553223,
+        "stoi": 0.900133206436541
+      },
+      {
+        "sample_id": "p232_029",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.346461057662964,
+        "stoi": 0.9906594118904886
+      },
+      {
+        "sample_id": "p232_030",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.5464868545532227,
+        "stoi": 0.9960493943155939
+      },
+      {
+        "sample_id": "p232_031",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.204413652420044,
+        "stoi": 0.8515377180980939
+      },
+      {
+        "sample_id": "p232_032",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.7867714166641235,
+        "stoi": 0.872904778946868
+      },
+      {
+        "sample_id": "p232_033",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.8808398246765137,
+        "stoi": 0.8639196218979263
+      },
+      {
+        "sample_id": "p232_034",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.181098699569702,
+        "stoi": 0.9094943390946859
+      },
+      {
+        "sample_id": "p232_035",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.3211886882781982,
+        "stoi": 0.98848687458628
+      },
+      {
+        "sample_id": "p232_036",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.3550126552581787,
+        "stoi": 0.9091688123906867
+      },
+      {
+        "sample_id": "p232_037",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.100851058959961,
+        "stoi": 0.9993088200647527
+      },
+      {
+        "sample_id": "p232_038",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.677980899810791,
+        "stoi": 0.9382386377581674
+      },
+      {
+        "sample_id": "p232_039",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 2.621495008468628,
+        "stoi": 0.775032890759559
+      },
+      {
+        "sample_id": "p232_040",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.5505568981170654,
+        "stoi": 0.9973788435451406
+      },
+      {
+        "sample_id": "p232_041",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.348360061645508,
+        "stoi": 0.9245861625687635
+      },
+      {
+        "sample_id": "p232_042",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.8928351402282715,
+        "stoi": 0.99889735843001
+      },
+      {
+        "sample_id": "p232_043",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.7352192401885986,
+        "stoi": 0.8895889268035354
+      },
+      {
+        "sample_id": "p232_044",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.530472993850708,
+        "stoi": 0.8354558756659543
+      },
+      {
+        "sample_id": "p232_045",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.8936054706573486,
+        "stoi": 0.9678260366614234
+      },
+      {
+        "sample_id": "p232_046",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.131239891052246,
+        "stoi": 0.849389245784934
+      },
+      {
+        "sample_id": "p232_047",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.1025469303131104,
+        "stoi": 0.9458060723179492
+      },
+      {
+        "sample_id": "p232_048",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.6991095542907715,
+        "stoi": 0.6564858166144611
+      },
+      {
+        "sample_id": "p232_049",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.5069899559020996,
+        "stoi": 0.997399870196817
+      },
+      {
+        "sample_id": "p232_050",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.692366600036621,
+        "stoi": 0.9282651133276909
+      },
+      {
+        "sample_id": "p232_051",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.405374765396118,
+        "stoi": 0.9244324929622741
+      },
+      {
+        "sample_id": "p232_052",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.6665256023406982,
+        "stoi": 0.8294162546803623
+      },
+      {
+        "sample_id": "p232_053",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.717622995376587,
+        "stoi": 0.9610298420936283
+      },
+      {
+        "sample_id": "p232_054",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.5748226642608643,
+        "stoi": 0.9879368718269724
+      },
+      {
+        "sample_id": "p232_055",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.599607467651367,
+        "stoi": 0.889630387753399
+      },
+      {
+        "sample_id": "p232_056",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.4376468658447266,
+        "stoi": 0.9006227134549456
+      },
+      {
+        "sample_id": "p232_057",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.387544631958008,
+        "stoi": 0.9823640141253221
+      },
+      {
+        "sample_id": "p232_058",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.9992079734802246,
+        "stoi": 0.9779905474336255
+      },
+      {
+        "sample_id": "p232_059",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 2.7555654048919678,
+        "stoi": 0.8258242940457673
+      },
+      {
+        "sample_id": "p232_060",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.7573838233947754,
+        "stoi": 0.9213121057765312
+      },
+      {
+        "sample_id": "p232_061",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.8654625415802,
+        "stoi": 0.9969585300555224
+      },
+      {
+        "sample_id": "p232_062",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.148256540298462,
+        "stoi": 0.9905689034269043
+      },
+      {
+        "sample_id": "p232_063",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.1719815731048584,
+        "stoi": 0.9916157759258276
+      },
+      {
+        "sample_id": "p232_064",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.682295322418213,
+        "stoi": 0.9890209660683976
+      },
+      {
+        "sample_id": "p232_065",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.413933515548706,
+        "stoi": 0.9346619180214477
+      },
+      {
+        "sample_id": "p232_066",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.5323164463043213,
+        "stoi": 0.9723433414851277
+      },
+      {
+        "sample_id": "p232_067",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.76707124710083,
+        "stoi": 0.9819205688888342
+      },
+      {
+        "sample_id": "p232_068",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.527289867401123,
+        "stoi": 0.9615649274053648
+      },
+      {
+        "sample_id": "p232_069",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.6155178546905518,
+        "stoi": 0.9864117265649976
+      },
+      {
+        "sample_id": "p232_070",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.2338125705718994,
+        "stoi": 0.9574547024838619
+      },
+      {
+        "sample_id": "p232_071",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.2122957706451416,
+        "stoi": 0.9316085407621859
+      },
+      {
+        "sample_id": "p232_072",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.1074299812316895,
+        "stoi": 0.829895712886276
+      },
+      {
+        "sample_id": "p232_073",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.3896090984344482,
+        "stoi": 0.9979826914451868
+      },
+      {
+        "sample_id": "p232_074",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.4505274295806885,
+        "stoi": 0.9257647730577325
+      },
+      {
+        "sample_id": "p232_075",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.8807384967803955,
+        "stoi": 0.9878601443393198
+      },
+      {
+        "sample_id": "p232_076",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.7011468410491943,
+        "stoi": 0.9015732231543716
+      },
+      {
+        "sample_id": "p232_077",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.20285177230835,
+        "stoi": 0.9038381525404371
+      },
+      {
+        "sample_id": "p232_078",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.9932496547698975,
+        "stoi": 0.998203456410528
+      },
+      {
+        "sample_id": "p232_079",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.9332127571105957,
+        "stoi": 0.9719428595348719
+      },
+      {
+        "sample_id": "p232_080",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.9267122745513916,
+        "stoi": 0.9807571453884424
+      },
+      {
+        "sample_id": "p232_081",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.597123861312866,
+        "stoi": 0.9411365444878858
+      },
+      {
+        "sample_id": "p232_082",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.6376137733459473,
+        "stoi": 0.8641106093721724
+      },
+      {
+        "sample_id": "p232_083",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.92415714263916,
+        "stoi": 0.9233548622308464
+      },
+      {
+        "sample_id": "p232_084",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.6675504446029663,
+        "stoi": 0.9027888528648733
+      },
+      {
+        "sample_id": "p232_085",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.9163899421691895,
+        "stoi": 0.997558324457094
+      },
+      {
+        "sample_id": "p232_086",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.769782543182373,
+        "stoi": 0.989307943218823
+      },
+      {
+        "sample_id": "p232_087",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.5472617149353027,
+        "stoi": 0.953277056224007
+      },
+      {
+        "sample_id": "p232_088",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.2177164554595947,
+        "stoi": 0.9429985981944939
+      },
+      {
+        "sample_id": "p232_089",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.561142921447754,
+        "stoi": 0.9263357050629756
+      },
+      {
+        "sample_id": "p232_090",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.1716997623443604,
+        "stoi": 0.9852472579936746
+      },
+      {
+        "sample_id": "p232_091",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.7290709018707275,
+        "stoi": 0.9696324333331031
+      },
+      {
+        "sample_id": "p232_092",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.50534725189209,
+        "stoi": 0.9179770175736608
+      },
+      {
+        "sample_id": "p232_093",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.530240297317505,
+        "stoi": 0.9230922528152189
+      },
+      {
+        "sample_id": "p232_094",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.2823541164398193,
+        "stoi": 0.9711297295885374
+      },
+      {
+        "sample_id": "p232_095",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.072890281677246,
+        "stoi": 0.934411553971146
+      },
+      {
+        "sample_id": "p232_096",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.74287748336792,
+        "stoi": 0.8369118714237761
+      },
+      {
+        "sample_id": "p232_097",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.687201738357544,
+        "stoi": 0.9980316165507291
+      },
+      {
+        "sample_id": "p232_098",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.1479508876800537,
+        "stoi": 0.9265895394935304
+      },
+      {
+        "sample_id": "p232_099",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 4.031574249267578,
+        "stoi": 0.9939503730029187
+      },
+      {
+        "sample_id": "p232_100",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.388841390609741,
+        "stoi": 0.9078537013583451
+      },
+      {
+        "sample_id": "p232_101",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.6883950233459473,
+        "stoi": 0.9976748624683464
+      },
+      {
+        "sample_id": "p232_102",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.5621979236602783,
+        "stoi": 0.9555995929806111
+      },
+      {
+        "sample_id": "p232_103",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.6199896335601807,
+        "stoi": 0.9687165772922146
+      },
+      {
+        "sample_id": "p232_104",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.7013049125671387,
+        "stoi": 0.939731375545599
+      },
+      {
+        "sample_id": "p232_105",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.671302318572998,
+        "stoi": 0.9669283543740825
+      },
+      {
+        "sample_id": "p232_106",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 4.258147716522217,
+        "stoi": 0.9917131848981893
+      },
+      {
+        "sample_id": "p232_107",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 4.022721290588379,
+        "stoi": 0.9719667805516509
+      },
+      {
+        "sample_id": "p232_108",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.3093156814575195,
+        "stoi": 0.9609274910730914
+      },
+      {
+        "sample_id": "p232_109",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.484712839126587,
+        "stoi": 0.9855434346847662
+      },
+      {
+        "sample_id": "p232_110",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.306734323501587,
+        "stoi": 0.9477457648952132
+      },
+      {
+        "sample_id": "p232_112",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.1657161712646484,
+        "stoi": 0.9565344444097397
+      },
+      {
+        "sample_id": "p232_113",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.6154088973999023,
+        "stoi": 0.7868855291939064
+      },
+      {
+        "sample_id": "p232_114",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.44254994392395,
+        "stoi": 0.9590517783677984
+      },
+      {
+        "sample_id": "p232_115",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.7088377475738525,
+        "stoi": 0.9690710592588806
+      },
+      {
+        "sample_id": "p232_116",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.134805679321289,
+        "stoi": 0.9281009888953965
+      },
+      {
+        "sample_id": "p232_117",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.2513506412506104,
+        "stoi": 0.9265745394632608
+      },
+      {
+        "sample_id": "p232_118",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.930253028869629,
+        "stoi": 0.9887134341384513
+      },
+      {
+        "sample_id": "p232_119",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.6997809410095215,
+        "stoi": 0.9508458921729834
+      },
+      {
+        "sample_id": "p232_120",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.970266580581665,
+        "stoi": 0.9731951926159598
+      },
+      {
+        "sample_id": "p232_121",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.403773546218872,
+        "stoi": 0.9705188222246711
+      },
+      {
+        "sample_id": "p232_123",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.5945494174957275,
+        "stoi": 0.9786667483971606
+      },
+      {
+        "sample_id": "p232_124",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.244684934616089,
+        "stoi": 0.9516698878362133
+      },
+      {
+        "sample_id": "p232_125",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.671271800994873,
+        "stoi": 0.8900766630964225
+      },
+      {
+        "sample_id": "p232_126",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.441948175430298,
+        "stoi": 0.9299030001273746
+      },
+      {
+        "sample_id": "p232_127",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.173922061920166,
+        "stoi": 0.9951775491699308
+      },
+      {
+        "sample_id": "p232_128",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 2.949176549911499,
+        "stoi": 0.9939470025728638
+      },
+      {
+        "sample_id": "p232_129",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.51528000831604,
+        "stoi": 0.9879620644213382
+      },
+      {
+        "sample_id": "p232_130",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.4387097358703613,
+        "stoi": 0.9839181996731192
+      },
+      {
+        "sample_id": "p232_131",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.515944004058838,
+        "stoi": 0.9854653930321665
+      },
+      {
+        "sample_id": "p232_132",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.4476101398468018,
+        "stoi": 0.858889879430454
+      },
+      {
+        "sample_id": "p232_133",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 1.9710057973861694,
+        "stoi": 0.8993356015250422
+      },
+      {
+        "sample_id": "p232_134",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.9733822345733643,
+        "stoi": 0.8908331595701442
+      },
+      {
+        "sample_id": "p232_135",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.8317275047302246,
+        "stoi": 0.964048657753872
+      },
+      {
+        "sample_id": "p232_136",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.0335657596588135,
+        "stoi": 0.8196810382117755
+      },
+      {
+        "sample_id": "p232_137",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.1479012966156006,
+        "stoi": 0.964449870533758
+      },
+      {
+        "sample_id": "p232_138",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 3.085505485534668,
+        "stoi": 0.8437740500697668
+      },
+      {
+        "sample_id": "p232_139",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.2542572021484375,
+        "stoi": 0.999837875344524
+      },
+      {
+        "sample_id": "p232_140",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.88201904296875,
+        "stoi": 0.878965197845595
+      },
+      {
+        "sample_id": "p232_141",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.7262606620788574,
+        "stoi": 0.8524772336287617
+      },
+      {
+        "sample_id": "p232_142",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.3102030754089355,
+        "stoi": 0.9220387945293413
+      },
+      {
+        "sample_id": "p232_143",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.6309704780578613,
+        "stoi": 0.9777028851142411
+      },
+      {
+        "sample_id": "p232_144",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.5000200271606445,
+        "stoi": 0.974720247752619
+      },
+      {
+        "sample_id": "p232_145",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.843780755996704,
+        "stoi": 0.8658691278688878
+      },
+      {
+        "sample_id": "p232_146",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.195063591003418,
+        "stoi": 0.9040764322763638
+      },
+      {
+        "sample_id": "p232_147",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 4.026630878448486,
+        "stoi": 0.9892973932967207
+      },
+      {
+        "sample_id": "p232_148",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.796856164932251,
+        "stoi": 0.9993448473070076
+      },
+      {
+        "sample_id": "p232_150",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.818601369857788,
+        "stoi": 0.9824263330717667
+      },
+      {
+        "sample_id": "p232_151",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.0029656887054443,
+        "stoi": 0.9922249046026815
+      },
+      {
+        "sample_id": "p232_152",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.484529733657837,
+        "stoi": 0.987066740328067
+      },
+      {
+        "sample_id": "p232_153",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.8250670433044434,
+        "stoi": 0.9024060576241854
+      },
+      {
+        "sample_id": "p232_154",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.2751898765563965,
+        "stoi": 0.9113444719706403
+      },
+      {
+        "sample_id": "p232_155",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.8538625240325928,
+        "stoi": 0.8217123646354332
+      },
+      {
+        "sample_id": "p232_156",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.8003220558166504,
+        "stoi": 0.9298255578893453
+      },
+      {
+        "sample_id": "p232_158",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.254460573196411,
+        "stoi": 0.9886200810578633
+      },
+      {
+        "sample_id": "p232_159",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.03598690032959,
+        "stoi": 0.9725673328030949
+      },
+      {
+        "sample_id": "p232_160",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.0985255241394043,
+        "stoi": 0.9109414634933848
+      },
+      {
+        "sample_id": "p232_161",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.780695676803589,
+        "stoi": 0.9912246760032195
+      },
+      {
+        "sample_id": "p232_162",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.0890655517578125,
+        "stoi": 0.9533039330475311
+      },
+      {
+        "sample_id": "p232_163",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8973898887634277,
+        "stoi": 0.9572525579492246
+      },
+      {
+        "sample_id": "p232_164",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.3439197540283203,
+        "stoi": 0.9247201231216099
+      },
+      {
+        "sample_id": "p232_165",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.5737791061401367,
+        "stoi": 0.9953208009543985
+      },
+      {
+        "sample_id": "p232_167",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.7370049953460693,
+        "stoi": 0.99618567158418
+      },
+      {
+        "sample_id": "p232_169",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.28848934173584,
+        "stoi": 0.9910791685713568
+      },
+      {
+        "sample_id": "p232_170",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.2526326179504395,
+        "stoi": 0.814416604669117
+      },
+      {
+        "sample_id": "p232_171",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.336021900177002,
+        "stoi": 0.9751335813238362
+      },
+      {
+        "sample_id": "p232_172",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.977174758911133,
+        "stoi": 0.9842776154523695
+      },
+      {
+        "sample_id": "p232_173",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.288755178451538,
+        "stoi": 0.9514886839837277
+      },
+      {
+        "sample_id": "p232_174",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.567768096923828,
+        "stoi": 0.9369628852798136
+      },
+      {
+        "sample_id": "p232_175",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.690135955810547,
+        "stoi": 0.9968192708905975
+      },
+      {
+        "sample_id": "p232_176",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.7510733604431152,
+        "stoi": 0.9471058102691725
+      },
+      {
+        "sample_id": "p232_177",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.0399293899536133,
+        "stoi": 0.8570960242963491
+      },
+      {
+        "sample_id": "p232_178",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.1677565574645996,
+        "stoi": 0.9144354681610679
+      },
+      {
+        "sample_id": "p232_179",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.590005874633789,
+        "stoi": 0.9747737539320558
+      },
+      {
+        "sample_id": "p232_180",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.594189167022705,
+        "stoi": 0.9821988378096684
+      },
+      {
+        "sample_id": "p232_181",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.205754280090332,
+        "stoi": 0.992485005786125
+      },
+      {
+        "sample_id": "p232_182",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.9598360061645508,
+        "stoi": 0.96964231356471
+      },
+      {
+        "sample_id": "p232_183",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.967819929122925,
+        "stoi": 0.97429635904741
+      },
+      {
+        "sample_id": "p232_184",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.5707736015319824,
+        "stoi": 0.9834830120746546
+      },
+      {
+        "sample_id": "p232_185",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.5592544078826904,
+        "stoi": 0.997716156607001
+      },
+      {
+        "sample_id": "p232_186",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.9193954467773438,
+        "stoi": 0.9125107334672015
+      },
+      {
+        "sample_id": "p232_187",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.245605945587158,
+        "stoi": 0.7885606489367905
+      },
+      {
+        "sample_id": "p232_188",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.520020008087158,
+        "stoi": 0.9495861071671802
+      },
+      {
+        "sample_id": "p232_189",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.874429702758789,
+        "stoi": 0.8957665808169516
+      },
+      {
+        "sample_id": "p232_190",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.582784414291382,
+        "stoi": 0.986671066301544
+      },
+      {
+        "sample_id": "p232_191",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.0671520233154297,
+        "stoi": 0.9409084140680403
+      },
+      {
+        "sample_id": "p232_193",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.2627856731414795,
+        "stoi": 0.9874596359453501
+      },
+      {
+        "sample_id": "p232_194",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.289551019668579,
+        "stoi": 0.98656107603926
+      },
+      {
+        "sample_id": "p232_195",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.5442240238189697,
+        "stoi": 0.9700132365616918
+      },
+      {
+        "sample_id": "p232_196",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.4810333251953125,
+        "stoi": 0.9911948667988772
+      },
+      {
+        "sample_id": "p232_197",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.46669340133667,
+        "stoi": 0.9883692063816797
+      },
+      {
+        "sample_id": "p232_198",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.5936813354492188,
+        "stoi": 0.9828743462171479
+      },
+      {
+        "sample_id": "p232_199",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.0785393714904785,
+        "stoi": 0.9430989812176299
+      },
+      {
+        "sample_id": "p232_200",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.91066575050354,
+        "stoi": 0.9934404799469403
+      },
+      {
+        "sample_id": "p232_201",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.6568477153778076,
+        "stoi": 0.9945957509608183
+      },
+      {
+        "sample_id": "p232_202",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.503941297531128,
+        "stoi": 0.9401903883235457
+      },
+      {
+        "sample_id": "p232_203",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.5363787412643433,
+        "stoi": 0.9228996254571736
+      },
+      {
+        "sample_id": "p232_204",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.9801807403564453,
+        "stoi": 0.9996659148808716
+      },
+      {
+        "sample_id": "p232_205",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.176137924194336,
+        "stoi": 0.9831198893912622
+      },
+      {
+        "sample_id": "p232_206",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.7535805702209473,
+        "stoi": 0.9610398805452781
+      },
+      {
+        "sample_id": "p232_207",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 2.588939666748047,
+        "stoi": 0.8700496632692223
+      },
+      {
+        "sample_id": "p232_208",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.7663979530334473,
+        "stoi": 0.8709537135637662
+      },
+      {
+        "sample_id": "p232_209",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.0599193572998047,
+        "stoi": 0.8659315049983856
+      },
+      {
+        "sample_id": "p232_210",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.5593810081481934,
+        "stoi": 0.9717196853595136
+      },
+      {
+        "sample_id": "p232_211",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.490679979324341,
+        "stoi": 0.8603870423921899
+      },
+      {
+        "sample_id": "p232_213",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.2927987575531006,
+        "stoi": 0.967113262396938
+      },
+      {
+        "sample_id": "p232_214",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.2652549743652344,
+        "stoi": 0.9952112962246907
+      },
+      {
+        "sample_id": "p232_215",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.5913655757904053,
+        "stoi": 0.9975605037061486
+      },
+      {
+        "sample_id": "p232_216",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.4296576976776123,
+        "stoi": 0.9904362172613703
+      },
+      {
+        "sample_id": "p232_217",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 4.000527858734131,
+        "stoi": 0.900696159139548
+      },
+      {
+        "sample_id": "p232_218",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.3844614028930664,
+        "stoi": 0.9514817847910566
+      },
+      {
+        "sample_id": "p232_219",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.001192331314087,
+        "stoi": 0.9607065180618579
+      },
+      {
+        "sample_id": "p232_220",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.180487871170044,
+        "stoi": 0.9520319485200668
+      },
+      {
+        "sample_id": "p232_221",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.2002604007720947,
+        "stoi": 0.9931117723007917
+      },
+      {
+        "sample_id": "p232_223",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.5447964668273926,
+        "stoi": 0.9520628599528002
+      },
+      {
+        "sample_id": "p232_224",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.8812360763549805,
+        "stoi": 0.9218786583205355
+      },
+      {
+        "sample_id": "p232_225",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.5379927158355713,
+        "stoi": 0.9426103116888416
+      },
+      {
+        "sample_id": "p232_226",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.916696310043335,
+        "stoi": 0.9874166454425777
+      },
+      {
+        "sample_id": "p232_227",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.7443134784698486,
+        "stoi": 0.9992898584854613
+      },
+      {
+        "sample_id": "p232_228",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.6482367515563965,
+        "stoi": 0.988938888691167
+      },
+      {
+        "sample_id": "p232_229",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.265705108642578,
+        "stoi": 0.9693902122909354
+      },
+      {
+        "sample_id": "p232_230",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.043126344680786,
+        "stoi": 0.905577959391999
+      },
+      {
+        "sample_id": "p232_231",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.3505797386169434,
+        "stoi": 0.9973258571519729
+      },
+      {
+        "sample_id": "p232_232",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.330626964569092,
+        "stoi": 0.982713079390515
+      },
+      {
+        "sample_id": "p232_234",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.0069451332092285,
+        "stoi": 0.8640250088696467
+      },
+      {
+        "sample_id": "p232_235",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.2695436477661133,
+        "stoi": 0.9978892973316136
+      },
+      {
+        "sample_id": "p232_236",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.132143497467041,
+        "stoi": 0.9199256084748152
+      },
+      {
+        "sample_id": "p232_237",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.6993422508239746,
+        "stoi": 0.9971876413641538
+      },
+      {
+        "sample_id": "p232_238",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.6261706352233887,
+        "stoi": 0.9993758231825867
+      },
+      {
+        "sample_id": "p232_239",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.273704767227173,
+        "stoi": 0.9965677131291464
+      },
+      {
+        "sample_id": "p232_240",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 3.595651865005493,
+        "stoi": 0.9888041782245097
+      },
+      {
+        "sample_id": "p232_241",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.6012725830078125,
+        "stoi": 0.9105533325536211
+      },
+      {
+        "sample_id": "p232_242",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.5315513610839844,
+        "stoi": 0.8434944787223384
+      },
+      {
+        "sample_id": "p232_243",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.8123605251312256,
+        "stoi": 0.9969410872397982
+      },
+      {
+        "sample_id": "p232_244",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.2549386024475098,
+        "stoi": 0.9861255962455964
+      },
+      {
+        "sample_id": "p232_245",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.66218638420105,
+        "stoi": 0.887846271869457
+      },
+      {
+        "sample_id": "p232_246",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.419260263442993,
+        "stoi": 0.9146636056263485
+      },
+      {
+        "sample_id": "p232_247",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.954591989517212,
+        "stoi": 0.9702033285107579
+      },
+      {
+        "sample_id": "p232_248",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.915574550628662,
+        "stoi": 0.9774460217777646
+      },
+      {
+        "sample_id": "p232_249",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.0754897594451904,
+        "stoi": 0.9971298819196551
+      },
+      {
+        "sample_id": "p232_250",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.3821394443511963,
+        "stoi": 0.9585138818208039
+      },
+      {
+        "sample_id": "p232_251",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.567174196243286,
+        "stoi": 0.9775441908548185
+      },
+      {
+        "sample_id": "p232_252",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.384594440460205,
+        "stoi": 0.9827918065612818
+      },
+      {
+        "sample_id": "p232_253",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.155259132385254,
+        "stoi": 0.9587882300954786
+      },
+      {
+        "sample_id": "p232_254",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.916154146194458,
+        "stoi": 0.9370771681828787
+      },
+      {
+        "sample_id": "p232_255",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.88938045501709,
+        "stoi": 0.9955460776293348
+      },
+      {
+        "sample_id": "p232_256",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.502903699874878,
+        "stoi": 0.9621871100595901
+      },
+      {
+        "sample_id": "p232_257",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.1365861892700195,
+        "stoi": 0.9968893541772096
+      },
+      {
+        "sample_id": "p232_258",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.0422768592834473,
+        "stoi": 0.9738842738736216
+      },
+      {
+        "sample_id": "p232_259",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.8000309467315674,
+        "stoi": 0.9947473680275709
+      },
+      {
+        "sample_id": "p232_260",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.9992244243621826,
+        "stoi": 0.9904639726681936
+      },
+      {
+        "sample_id": "p232_261",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.453716516494751,
+        "stoi": 0.9050091847731573
+      },
+      {
+        "sample_id": "p232_263",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.870312213897705,
+        "stoi": 0.8612021278268559
+      },
+      {
+        "sample_id": "p232_264",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.7341272830963135,
+        "stoi": 0.996510522057139
+      },
+      {
+        "sample_id": "p232_265",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.505593776702881,
+        "stoi": 0.9701950054559878
+      },
+      {
+        "sample_id": "p232_266",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.3617935180664062,
+        "stoi": 0.9474958858434906
+      },
+      {
+        "sample_id": "p232_267",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.7912336587905884,
+        "stoi": 0.914868935983852
+      },
+      {
+        "sample_id": "p232_268",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.948359727859497,
+        "stoi": 0.9890126325563708
+      },
+      {
+        "sample_id": "p232_269",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.725022315979004,
+        "stoi": 0.9916316851940881
+      },
+      {
+        "sample_id": "p232_270",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8836090564727783,
+        "stoi": 0.9785778614371134
+      },
+      {
+        "sample_id": "p232_271",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.361860513687134,
+        "stoi": 0.9758131847808661
+      },
+      {
+        "sample_id": "p232_272",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.8782334327697754,
+        "stoi": 0.9409909762338496
+      },
+      {
+        "sample_id": "p232_273",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.0710010528564453,
+        "stoi": 0.9674546151785318
+      },
+      {
+        "sample_id": "p232_274",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.044921398162842,
+        "stoi": 0.9164227711664303
+      },
+      {
+        "sample_id": "p232_275",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.6019372940063477,
+        "stoi": 0.9593659055085179
+      },
+      {
+        "sample_id": "p232_276",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.917130708694458,
+        "stoi": 0.996309929135673
+      },
+      {
+        "sample_id": "p232_277",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 2.886092185974121,
+        "stoi": 0.9579939248370752
+      },
+      {
+        "sample_id": "p232_278",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.8286144733428955,
+        "stoi": 0.9894390093667865
+      },
+      {
+        "sample_id": "p232_279",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.1381430625915527,
+        "stoi": 0.8631440124549411
+      },
+      {
+        "sample_id": "p232_280",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.108391046524048,
+        "stoi": 0.9356789973535228
+      },
+      {
+        "sample_id": "p232_281",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.2058167457580566,
+        "stoi": 0.8514563286891529
+      },
+      {
+        "sample_id": "p232_282",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.2353804111480713,
+        "stoi": 0.9713536695027668
+      },
+      {
+        "sample_id": "p232_283",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.6939531564712524,
+        "stoi": 0.8649393512280346
+      },
+      {
+        "sample_id": "p232_284",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.728379249572754,
+        "stoi": 0.996176726706495
+      },
+      {
+        "sample_id": "p232_285",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.4245693683624268,
+        "stoi": 0.9638027230130586
+      },
+      {
+        "sample_id": "p232_286",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.7503890991210938,
+        "stoi": 0.9689841832087067
+      },
+      {
+        "sample_id": "p232_287",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.6286656856536865,
+        "stoi": 0.9405250489916492
+      },
+      {
+        "sample_id": "p232_288",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.210502624511719,
+        "stoi": 0.9924914259075323
+      },
+      {
+        "sample_id": "p232_289",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.144729137420654,
+        "stoi": 0.999502334557258
+      },
+      {
+        "sample_id": "p232_290",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 4.153353214263916,
+        "stoi": 0.9991391050629466
+      },
+      {
+        "sample_id": "p232_291",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.6912307739257812,
+        "stoi": 0.9984522733473525
+      },
+      {
+        "sample_id": "p232_292",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.747880220413208,
+        "stoi": 0.9969280189518076
+      },
+      {
+        "sample_id": "p232_293",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.1350977420806885,
+        "stoi": 0.9808959072640999
+      },
+      {
+        "sample_id": "p232_294",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.108643054962158,
+        "stoi": 0.9781110085628655
+      },
+      {
+        "sample_id": "p232_295",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.344796895980835,
+        "stoi": 0.9289369226679293
+      },
+      {
+        "sample_id": "p232_296",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.7071115970611572,
+        "stoi": 0.9505678356163635
+      },
+      {
+        "sample_id": "p232_297",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.5456082820892334,
+        "stoi": 0.9476361973769177
+      },
+      {
+        "sample_id": "p232_298",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 2.5994393825531006,
+        "stoi": 0.9598344115610129
+      },
+      {
+        "sample_id": "p232_299",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.6702513694763184,
+        "stoi": 0.9467193508730175
+      },
+      {
+        "sample_id": "p232_300",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.293203830718994,
+        "stoi": 0.9041242215156954
+      },
+      {
+        "sample_id": "p232_301",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.766024112701416,
+        "stoi": 0.9915997882423886
+      },
+      {
+        "sample_id": "p232_302",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.0612258911132812,
+        "stoi": 0.8416291078863554
+      },
+      {
+        "sample_id": "p232_303",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.8910632133483887,
+        "stoi": 0.8821038019022643
+      },
+      {
+        "sample_id": "p232_305",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.0622880458831787,
+        "stoi": 0.9684710996106638
+      },
+      {
+        "sample_id": "p232_306",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 1.994370937347412,
+        "stoi": 0.8881859130335915
+      },
+      {
+        "sample_id": "p232_307",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 1.9008886814117432,
+        "stoi": 0.9405508260724585
+      },
+      {
+        "sample_id": "p232_308",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.332058906555176,
+        "stoi": 0.8787993289403543
+      },
+      {
+        "sample_id": "p232_309",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.980586290359497,
+        "stoi": 0.9825635579901989
+      },
+      {
+        "sample_id": "p232_310",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 2.9534592628479004,
+        "stoi": 0.9610498596819222
+      },
+      {
+        "sample_id": "p232_311",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.8247830867767334,
+        "stoi": 0.9797460703930061
+      },
+      {
+        "sample_id": "p232_312",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.5585715770721436,
+        "stoi": 0.970078605360991
+      },
+      {
+        "sample_id": "p232_313",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.4409236907958984,
+        "stoi": 0.9554816912018319
+      },
+      {
+        "sample_id": "p232_314",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 2.592514753341675,
+        "stoi": 0.9300052807168703
+      },
+      {
+        "sample_id": "p232_315",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.1934621334075928,
+        "stoi": 0.9181187024798653
+      },
+      {
+        "sample_id": "p232_316",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 1.5630481243133545,
+        "stoi": 0.84717026718541
+      },
+      {
+        "sample_id": "p232_317",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.5946431159973145,
+        "stoi": 0.9945079173513941
+      },
+      {
+        "sample_id": "p232_318",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.420226812362671,
+        "stoi": 0.9914965885533479
+      },
+      {
+        "sample_id": "p232_319",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.9246878623962402,
+        "stoi": 0.9761221029652638
+      },
+      {
+        "sample_id": "p232_320",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.0739848613739014,
+        "stoi": 0.9193617545002305
+      },
+      {
+        "sample_id": "p232_321",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.465549945831299,
+        "stoi": 0.996753451221066
+      },
+      {
+        "sample_id": "p232_322",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.5027060508728027,
+        "stoi": 0.9309434850407412
+      },
+      {
+        "sample_id": "p232_323",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.305158853530884,
+        "stoi": 0.9631154236977395
+      },
+      {
+        "sample_id": "p232_324",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.4997920989990234,
+        "stoi": 0.9438525627621595
+      },
+      {
+        "sample_id": "p232_325",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 2.9650890827178955,
+        "stoi": 0.9906672312045062
+      },
+      {
+        "sample_id": "p232_326",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.553607225418091,
+        "stoi": 0.8488480829150435
+      },
+      {
+        "sample_id": "p232_327",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.1715850830078125,
+        "stoi": 0.9884127680597599
+      },
+      {
+        "sample_id": "p232_328",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.541033983230591,
+        "stoi": 0.8957694804254605
+      },
+      {
+        "sample_id": "p232_329",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.1233229637146,
+        "stoi": 0.9996644187798142
+      },
+      {
+        "sample_id": "p232_330",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.2706103324890137,
+        "stoi": 0.9825820870411148
+      },
+      {
+        "sample_id": "p232_331",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.7092411518096924,
+        "stoi": 0.9856785945800778
+      },
+      {
+        "sample_id": "p232_332",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.666621685028076,
+        "stoi": 0.9977337895742106
+      },
+      {
+        "sample_id": "p232_333",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 4.011987209320068,
+        "stoi": 0.9553470237093823
+      },
+      {
+        "sample_id": "p232_334",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.372108221054077,
+        "stoi": 0.9941890971645655
+      },
+      {
+        "sample_id": "p232_335",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.1497561931610107,
+        "stoi": 0.900755868822139
+      },
+      {
+        "sample_id": "p232_336",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.6320924758911133,
+        "stoi": 0.9225644181335687
+      },
+      {
+        "sample_id": "p232_337",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.633350133895874,
+        "stoi": 0.9975517747500482
+      },
+      {
+        "sample_id": "p232_338",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.684100389480591,
+        "stoi": 0.9977793385460375
+      },
+      {
+        "sample_id": "p232_339",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.601271152496338,
+        "stoi": 0.9985266983258354
+      },
+      {
+        "sample_id": "p232_340",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 2.6504173278808594,
+        "stoi": 0.9652410688580368
+      },
+      {
+        "sample_id": "p232_341",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.222618579864502,
+        "stoi": 0.9822314898380617
+      },
+      {
+        "sample_id": "p232_342",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.0527501106262207,
+        "stoi": 0.9161251218869018
+      },
+      {
+        "sample_id": "p232_343",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.1995580196380615,
+        "stoi": 0.9249254041897371
+      },
+      {
+        "sample_id": "p232_344",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.2033729553222656,
+        "stoi": 0.9068201728752024
+      },
+      {
+        "sample_id": "p232_346",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.7026267051696777,
+        "stoi": 0.9645923152545246
+      },
+      {
+        "sample_id": "p232_347",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.2719309329986572,
+        "stoi": 0.9947120943658961
+      },
+      {
+        "sample_id": "p232_348",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.5131702423095703,
+        "stoi": 0.9755712432999137
+      },
+      {
+        "sample_id": "p232_349",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.7245500087738037,
+        "stoi": 0.9698982978427501
+      },
+      {
+        "sample_id": "p232_350",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.1447038650512695,
+        "stoi": 0.9898370390462224
+      },
+      {
+        "sample_id": "p232_351",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.772247552871704,
+        "stoi": 0.9719935691453486
+      },
+      {
+        "sample_id": "p232_352",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.6588029861450195,
+        "stoi": 0.9970760132579196
+      },
+      {
+        "sample_id": "p232_353",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.2292633056640625,
+        "stoi": 0.9963679013761718
+      },
+      {
+        "sample_id": "p232_354",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.7869675159454346,
+        "stoi": 0.8761367767658887
+      },
+      {
+        "sample_id": "p232_355",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.312927722930908,
+        "stoi": 0.9840276882405974
+      },
+      {
+        "sample_id": "p232_356",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.7157649993896484,
+        "stoi": 0.9505929071641205
+      },
+      {
+        "sample_id": "p232_357",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 3.2386727333068848,
+        "stoi": 0.9793295186255433
+      },
+      {
+        "sample_id": "p232_358",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.19110107421875,
+        "stoi": 0.898970914612123
+      },
+      {
+        "sample_id": "p232_359",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.5938329696655273,
+        "stoi": 0.9139574065874432
+      },
+      {
+        "sample_id": "p232_360",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.439330577850342,
+        "stoi": 0.9548446841648233
+      },
+      {
+        "sample_id": "p232_361",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.3883092403411865,
+        "stoi": 0.9981517172061075
+      },
+      {
+        "sample_id": "p232_362",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.342343807220459,
+        "stoi": 0.9953698459449484
+      },
+      {
+        "sample_id": "p232_363",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.9673380851745605,
+        "stoi": 0.9854407503410533
+      },
+      {
+        "sample_id": "p232_364",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 3.162827968597412,
+        "stoi": 0.986296777737935
+      },
+      {
+        "sample_id": "p232_365",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 2.6056535243988037,
+        "stoi": 0.9030480252087293
+      },
+      {
+        "sample_id": "p232_366",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.65433931350708,
+        "stoi": 0.9962045534142752
+      },
+      {
+        "sample_id": "p232_367",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 3.3842248916625977,
+        "stoi": 0.9053012487422115
+      },
+      {
+        "sample_id": "p232_368",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.214761257171631,
+        "stoi": 0.9245306075126497
+      },
+      {
+        "sample_id": "p232_369",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 3.0662219524383545,
+        "stoi": 0.9836399881252521
+      },
+      {
+        "sample_id": "p232_370",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.731998920440674,
+        "stoi": 0.9810259722008732
+      },
+      {
+        "sample_id": "p232_371",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.553422212600708,
+        "stoi": 0.9991347730624042
+      },
+      {
+        "sample_id": "p232_372",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 2.907520055770874,
+        "stoi": 0.9308102116268347
+      },
+      {
+        "sample_id": "p232_373",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.9944894313812256,
+        "stoi": 0.9976562555747989
+      },
+      {
+        "sample_id": "p232_374",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.559549331665039,
+        "stoi": 0.9947291737698655
+      },
+      {
+        "sample_id": "p232_375",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.273273468017578,
+        "stoi": 0.993503804899636
+      },
+      {
+        "sample_id": "p232_377",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.0299110412597656,
+        "stoi": 0.9896880996919878
+      },
+      {
+        "sample_id": "p232_378",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.534482955932617,
+        "stoi": 0.9816816362043371
+      },
+      {
+        "sample_id": "p232_379",
+        "snr": 17.5,
+        "noise_type": "bus",
+        "pesq": 3.4704887866973877,
+        "stoi": 0.983168397562244
+      },
+      {
+        "sample_id": "p232_380",
+        "snr": 12.5,
+        "noise_type": "bus",
+        "pesq": 3.51444411277771,
+        "stoi": 0.9873514150751475
+      },
+      {
+        "sample_id": "p232_381",
+        "snr": 7.5,
+        "noise_type": "bus",
+        "pesq": 3.3503406047821045,
+        "stoi": 0.951379047111847
+      },
+      {
+        "sample_id": "p232_382",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 3.718223810195923,
+        "stoi": 0.9388175921018597
+      },
+      {
+        "sample_id": "p232_383",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.171891927719116,
+        "stoi": 0.9950338945740917
+      },
+      {
+        "sample_id": "p232_384",
+        "snr": 12.5,
+        "noise_type": "cafe",
+        "pesq": 2.60610294342041,
+        "stoi": 0.9068525411756978
+      },
+      {
+        "sample_id": "p232_385",
+        "snr": 7.5,
+        "noise_type": "cafe",
+        "pesq": 2.9696309566497803,
+        "stoi": 0.9351512767754414
+      },
+      {
+        "sample_id": "p232_386",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.8759804964065552,
+        "stoi": 0.8290900071146061
+      },
+      {
+        "sample_id": "p232_387",
+        "snr": 17.5,
+        "noise_type": "living",
+        "pesq": 3.782205581665039,
+        "stoi": 0.9933831519599141
+      },
+      {
+        "sample_id": "p232_388",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.42773699760437,
+        "stoi": 0.8898960935196012
+      },
+      {
+        "sample_id": "p232_389",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 2.492661952972412,
+        "stoi": 0.9510113306726204
+      },
+      {
+        "sample_id": "p232_390",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 2.40244197845459,
+        "stoi": 0.9197018243947284
+      },
+      {
+        "sample_id": "p232_391",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 4.232525825500488,
+        "stoi": 0.9975706156210837
+      },
+      {
+        "sample_id": "p232_392",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 4.140169143676758,
+        "stoi": 0.9774954511518772
+      },
+      {
+        "sample_id": "p232_393",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.7259111404418945,
+        "stoi": 0.9991080275614739
+      },
+      {
+        "sample_id": "p232_394",
+        "snr": 2.5,
+        "noise_type": "office",
+        "pesq": 3.6369266510009766,
+        "stoi": 0.9981089220926233
+      },
+      {
+        "sample_id": "p232_396",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.1633832454681396,
+        "stoi": 0.9628828617106193
+      },
+      {
+        "sample_id": "p232_397",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.58271861076355,
+        "stoi": 0.9974047112640306
+      },
+      {
+        "sample_id": "p232_398",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 2.968604803085327,
+        "stoi": 0.9820612552794161
+      },
+      {
+        "sample_id": "p232_399",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.533961057662964,
+        "stoi": 0.8993185532251778
+      },
+      {
+        "sample_id": "p232_400",
+        "snr": 17.5,
+        "noise_type": "psquare",
+        "pesq": 3.615065336227417,
+        "stoi": 0.9996592407689842
+      },
+      {
+        "sample_id": "p232_402",
+        "snr": 7.5,
+        "noise_type": "living",
+        "pesq": 3.3813636302948,
+        "stoi": 0.9766281352052285
+      },
+      {
+        "sample_id": "p232_403",
+        "snr": 12.5,
+        "noise_type": "living",
+        "pesq": 2.585878610610962,
+        "stoi": 0.9599366117323381
+      },
+      {
+        "sample_id": "p232_404",
+        "snr": 17.5,
+        "noise_type": "cafe",
+        "pesq": 3.5819411277770996,
+        "stoi": 0.9962215861492141
+      },
+      {
+        "sample_id": "p232_405",
+        "snr": 7.5,
+        "noise_type": "psquare",
+        "pesq": 3.7508249282836914,
+        "stoi": 0.9804644463750005
+      },
+      {
+        "sample_id": "p232_407",
+        "snr": 2.5,
+        "noise_type": "living",
+        "pesq": 1.7565250396728516,
+        "stoi": 0.8129022547912055
+      },
+      {
+        "sample_id": "p232_409",
+        "snr": 2.5,
+        "noise_type": "psquare",
+        "pesq": 2.4352285861968994,
+        "stoi": 0.9090780184433847
+      },
+      {
+        "sample_id": "p232_410",
+        "snr": 7.5,
+        "noise_type": "office",
+        "pesq": 3.3502557277679443,
+        "stoi": 0.9634121545393334
+      },
+      {
+        "sample_id": "p232_411",
+        "snr": 17.5,
+        "noise_type": "office",
+        "pesq": 3.288323163986206,
+        "stoi": 0.9792330787625573
+      },
+      {
+        "sample_id": "p232_412",
+        "snr": 12.5,
+        "noise_type": "psquare",
+        "pesq": 3.298426389694214,
+        "stoi": 0.9693144806609437
+      },
+      {
+        "sample_id": "p232_413",
+        "snr": 12.5,
+        "noise_type": "office",
+        "pesq": 3.801328659057617,
+        "stoi": 0.9993566309340114
+      },
+      {
+        "sample_id": "p232_414",
+        "snr": 2.5,
+        "noise_type": "bus",
+        "pesq": 1.670120358467102,
+        "stoi": 0.9050143055554968
+      },
+      {
+        "sample_id": "p232_415",
+        "snr": 2.5,
+        "noise_type": "cafe",
+        "pesq": 1.9322818517684937,
+        "stoi": 0.8983726489987904
+      }
+    ]
+  }
+}

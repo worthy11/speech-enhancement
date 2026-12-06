@@ -1,10 +1,8 @@
 voicebank-demand
 BSRNN
 data
-figures
-results
 sources
-NOTES.md
+*NOTES*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

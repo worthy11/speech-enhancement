@@ -1,0 +1,53 @@
+{
+  "checkpoint": "snn_steps_10_seed123_last.pt",
+  "epoch": 22,
+  "best_epoch": 16,
+  "best_val_loss": 0.10647714732063783,
+  "config": {
+    "pipeline_name": "snn_steps_10_seed123",
+    "model_type": "SNNPipeline",
+    "seed": 123,
+    "split": {
+      "method": "GroupShuffleSplit",
+      "val_ratio": 0.2,
+      "random_state": 123,
+      "group_by": "speaker",
+      "split_id": "gss_val0.2_seed123"
+    },
+    "preprocessing": {
+      "sr": 16000,
+      "n_fft": 512,
+      "hop_length": 128,
+      "win_length": 512,
+      "window": "hann",
+      "irm_beta": 0.5,
+      "feat": "log1p(mag)",
+      "feat_norm": {
+        "method": "minmax_train",
+        "global_min": 4.871658632055187e-13,
+        "global_max": 4.9417829513549805
+      }
+    },
+    "training": {
+      "num_epochs": 50,
+      "batch_size": 32,
+      "early_stopping_patience": 6,
+      "early_stopping_min_delta": 0.0001,
+      "lr_scheduler": {
+        "type": "ReduceLROnPlateau",
+        "factor": 0.5,
+        "patience": 4,
+        "min_lr": 1e-06
+      }
+    },
+    "model": {
+      "in_dim": 257,
+      "out_dim": 257,
+      "hidden": 128,
+      "num_steps": 10,
+      "beta": 0.9,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  }
+}

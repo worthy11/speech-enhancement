@@ -1,0 +1,66 @@
+[
+  {
+    "pipeline_a": "ann_small_seed123",
+    "pipeline_b": "snn_steps_5_seed123",
+    "diff_definition": "A - B on matched sample_id (positive => A higher/better)",
+    "n_shared": 824,
+    "metrics": {
+      "pesq": {
+        "n_paired": 824,
+        "mean_diff": 0.078,
+        "std_diff": 0.123,
+        "ci95_low": 0.07,
+        "ci95_high": 0.087,
+        "n_bootstrap": 10000,
+        "alpha": 0.05,
+        "seed": 123,
+        "mean_a": 2.31,
+        "mean_b": 2.231
+      },
+      "stoi": {
+        "n_paired": 824,
+        "mean_diff": 0.007,
+        "std_diff": 0.011,
+        "ci95_low": 0.006,
+        "ci95_high": 0.008,
+        "n_bootstrap": 10000,
+        "alpha": 0.05,
+        "seed": 123,
+        "mean_a": 0.925,
+        "mean_b": 0.918
+      }
+    }
+  },
+  {
+    "pipeline_a": "ann_small_seed123",
+    "pipeline_b": "snn_steps_10_seed123",
+    "diff_definition": "A - B on matched sample_id (positive => A higher/better)",
+    "n_shared": 824,
+    "metrics": {
+      "pesq": {
+        "n_paired": 824,
+        "mean_diff": 0.052,
+        "std_diff": 0.142,
+        "ci95_low": 0.042,
+        "ci95_high": 0.062,
+        "n_bootstrap": 10000,
+        "alpha": 0.05,
+        "seed": 123,
+        "mean_a": 2.31,
+        "mean_b": 2.258
+      },
+      "stoi": {
+        "n_paired": 824,
+        "mean_diff": 0.006,
+        "std_diff": 0.01,
+        "ci95_low": 0.005,
+        "ci95_high": 0.007,
+        "n_bootstrap": 10000,
+        "alpha": 0.05,
+        "seed": 123,
+        "mean_a": 0.925,
+        "mean_b": 0.919
+      }
+    }
+  }
+]
