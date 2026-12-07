@@ -331,200 +331,85 @@
   "test_evaluation": {
     "overall": {
       "pesq": {
-        "mean": 2.231,
-        "std": 0.782,
+        "mean": 2.231429288977558,
+        "std": 0.7819736132930978,
         "std_across": "recordings"
       },
       "stoi": {
-        "mean": 0.918,
-        "std": 0.071,
+        "mean": 0.9175477679193417,
+        "std": 0.07089023316988237,
         "std_across": "recordings"
       },
-      "spike_count": {
-        "mean": 54118.755,
-        "std": 20189.047,
-        "std_across": "recordings"
-      },
-      "spike_count_per_frame": {
-        "mean": 171.371,
-        "std": 13.399,
-        "std_across": "recordings"
-      },
-      "spike_count_per_second": {
-        "mean": 21459.377,
-        "std": 1677.462,
-        "std_across": "recordings"
-      },
-      "spike_rate_per_timestep": {
-        "mean": 34.274,
-        "std": 2.68,
-        "std_across": "recordings"
-      },
-      "spike_rate_per_neuron": {
-        "mean": 0.268,
-        "std": 0.021,
-        "std_across": "recordings"
-      }
+      "pesq_vs_noisy": 0.2640997161274976,
+      "stoi_vs_noisy": -0.0035152758654872773
     },
     "by_snr": [
       {
         "snr": 2.5,
         "metrics": {
           "pesq": {
-            "mean": 1.605,
-            "std": 0.516,
+            "mean": 1.6046293236783162,
+            "std": 0.516143124801497,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.864,
-            "std": 0.088,
+            "mean": 0.8643317199724375,
+            "std": 0.08798806804333412,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 52400.237,
-            "std": 21400.274,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 166.751,
-            "std": 18.693,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20881.717,
-            "std": 2340.007,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 33.35,
-            "std": 3.739,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.261,
-            "std": 0.029,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.18521459897359227,
+          "stoi_vs_noisy": -0.003928594677625408
         }
       },
       {
         "snr": 7.5,
         "metrics": {
           "pesq": {
-            "mean": 2.013,
-            "std": 0.637,
+            "mean": 2.0133195895593143,
+            "std": 0.6371411074959271,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.917,
-            "std": 0.058,
+            "mean": 0.9165302237753751,
+            "std": 0.05795063407191624,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 55668.801,
-            "std": 19356.709,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 172.338,
-            "std": 14.072,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21580.976,
-            "std": 1763.13,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.468,
-            "std": 2.814,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.269,
-            "std": 0.022,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.25287566948862916,
+          "stoi_vs_noisy": -0.0023319312948673065
         }
       },
       {
         "snr": 12.5,
         "metrics": {
           "pesq": {
-            "mean": 2.387,
-            "std": 0.683,
+            "mean": 2.387106870107605,
+            "std": 0.683165960529081,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.937,
-            "std": 0.049,
+            "mean": 0.9370097231453857,
+            "std": 0.049307293026169645,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 53809.377,
-            "std": 19676.315,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 173.396,
-            "std": 9.538,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21711.965,
-            "std": 1194.083,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.679,
-            "std": 1.908,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.271,
-            "std": 0.015,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2881358712191746,
+          "stoi_vs_noisy": -0.0032799283665226886
         }
       },
       {
         "snr": 17.5,
         "metrics": {
           "pesq": {
-            "mean": 2.93,
-            "std": 0.598,
+            "mean": 2.92972797330688,
+            "std": 0.5976406305049613,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.953,
-            "std": 0.046,
+            "mean": 0.9528257644236318,
+            "std": 0.04562178874315906,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 54611.23,
-            "std": 20117.135,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 173.03,
-            "std": 6.981,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21666.438,
-            "std": 873.298,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.606,
-            "std": 1.396,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.27,
-            "std": 0.011,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.3310893668847923,
+          "stoi_vs_noisy": -0.004529633315098369
         }
       }
     ],
@@ -533,200 +418,85 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 2.777,
-            "std": 0.737,
+            "mean": 2.7768294440536962,
+            "std": 0.7368582844533192,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.95,
-            "std": 0.045,
+            "mean": 0.9498236697151641,
+            "std": 0.04479527225708821,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 57124.445,
-            "std": 21957.56,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 183.096,
-            "std": 7.658,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22927.763,
-            "std": 958.78,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 36.619,
-            "std": 1.532,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.286,
-            "std": 0.012,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.296045974987309,
+          "stoi_vs_noisy": -0.002025666913912816
         }
       },
       {
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 1.725,
-            "std": 0.524,
+            "mean": 1.7253440291416355,
+            "std": 0.5243416950384385,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.875,
-            "std": 0.085,
+            "mean": 0.8747667451138752,
+            "std": 0.08504590766400891,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 50669.293,
-            "std": 16016.067,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 160.374,
-            "std": 9.871,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20079.212,
-            "std": 1234.397,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 32.075,
-            "std": 1.974,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.251,
-            "std": 0.015,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.23537460769095087,
+          "stoi_vs_noisy": -0.0021982734711478713
         }
       },
       {
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 1.842,
-            "std": 0.558,
+            "mean": 1.8418348927095711,
+            "std": 0.558220611996714,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.895,
-            "std": 0.068,
+            "mean": 0.8949608388362996,
+            "std": 0.06773232661821707,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 49091.572,
-            "std": 16510.42,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 160.963,
-            "std": 11.173,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20157.8,
-            "std": 1397.753,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 32.193,
-            "std": 2.235,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.252,
-            "std": 0.017,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2296928562313676,
+          "stoi_vs_noisy": -0.008935087049231627
         }
       },
       {
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 2.84,
-            "std": 0.626,
+            "mean": 2.8398458092677883,
+            "std": 0.6258236147407461,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.955,
-            "std": 0.055,
+            "mean": 0.9548300539721406,
+            "std": 0.05477017799038364,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 58797.756,
-            "std": 19410.996,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 182.62,
-            "std": 5.575,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22869.146,
-            "std": 695.946,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 36.524,
-            "std": 1.115,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.285,
-            "std": 0.009,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.31324301332962223,
+          "stoi_vs_noisy": -0.003555318248632977
         }
       },
       {
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 1.981,
-            "std": 0.634,
+            "mean": 1.9810962626732975,
+            "std": 0.6337585009192214,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.914,
-            "std": 0.059,
+            "mean": 0.9136801484055317,
+            "std": 0.05941702432692322,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 54961.735,
-            "std": 24090.908,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 169.949,
-            "std": 9.525,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21281.011,
-            "std": 1191.802,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 33.99,
-            "std": 1.905,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.266,
-            "std": 0.015,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2467730253575795,
+          "stoi_vs_noisy": -0.0008287014883329169
         }
       }
     ],
@@ -736,40 +506,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 2.041,
-            "std": 0.563,
+            "mean": 2.0412492553393045,
+            "std": 0.5633874470611137,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.917,
-            "std": 0.057,
+            "mean": 0.917045594838231,
+            "std": 0.057127393519132944,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 55733.595,
-            "std": 18821.054,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 185.963,
-            "std": 11.434,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 23287.193,
-            "std": 1428.316,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 37.193,
-            "std": 2.287,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.291,
-            "std": 0.018,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.27637824558076396,
+          "stoi_vs_noisy": 0.000719824981674555
         }
       },
       {
@@ -777,40 +524,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 1.223,
-            "std": 0.15,
+            "mean": 1.2227083983875455,
+            "std": 0.1495169442327073,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.779,
-            "std": 0.076,
+            "mean": 0.7786988681737205,
+            "std": 0.07568535892291689,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 45994.333,
-            "std": 12757.6,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 151.141,
-            "std": 7.593,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 18925.026,
-            "std": 948.274,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 30.228,
-            "std": 1.519,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.236,
-            "std": 0.012,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.07382379259381966,
+          "stoi_vs_noisy": -0.002579347420478717
         }
       },
       {
@@ -818,40 +542,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 1.279,
-            "std": 0.176,
+            "mean": 1.2794191070965357,
+            "std": 0.17591593822964594,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.827,
-            "std": 0.062,
+            "mean": 0.827402909613153,
+            "std": 0.06157437854018322,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 44379.976,
-            "std": 13577.639,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 149.047,
-            "std": 8.03,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 18668.346,
-            "std": 1007.962,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 29.809,
-            "std": 1.606,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.233,
-            "std": 0.013,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.09984897715704766,
+          "stoi_vs_noisy": -0.015117823520739648
         }
       },
       {
@@ -859,40 +560,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 2.101,
-            "std": 0.43,
+            "mean": 2.1014512211084364,
+            "std": 0.4296077598954492,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.933,
-            "std": 0.078,
+            "mean": 0.9328768417884679,
+            "std": 0.07802249330107108,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 62291.85,
-            "std": 21991.921,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 184.934,
-            "std": 7.058,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 23163.147,
-            "std": 873.401,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 36.987,
-            "std": 1.412,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.289,
-            "std": 0.011,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.32611074745655033,
+          "stoi_vs_noisy": -0.002695828800516775
         }
       },
       {
@@ -900,40 +578,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 1.397,
-            "std": 0.22,
+            "mean": 1.3970340781095552,
+            "std": 0.21965252079140293,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.869,
-            "std": 0.061,
+            "mean": 0.8690098222561337,
+            "std": 0.06076208622517045,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 54113.244,
-            "std": 30069.911,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 163.456,
-            "std": 13.207,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20463.553,
-            "std": 1651.812,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 32.691,
-            "std": 2.641,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.255,
-            "std": 0.021,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.15592315720348826,
+          "stoi_vs_noisy": 0.00018689229397717
         }
       },
       {
@@ -941,40 +596,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 2.632,
-            "std": 0.521,
+            "mean": 2.6318033875488656,
+            "std": 0.5209830247996144,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.954,
-            "std": 0.036,
+            "mean": 0.9544604649330918,
+            "std": 0.03635100017125792,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 60509.78,
-            "std": 24138.607,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 185.405,
-            "std": 5.889,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 23220.115,
-            "std": 739.228,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 37.081,
-            "std": 1.178,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.29,
-            "std": 0.009,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.3551659496819104,
+          "stoi_vs_noisy": -0.002626100993297298
         }
       },
       {
@@ -982,40 +614,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 1.492,
-            "std": 0.259,
+            "mean": 1.4924074679613113,
+            "std": 0.2594277098708689,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.873,
-            "std": 0.062,
+            "mean": 0.8726835802205357,
+            "std": 0.06155180071671265,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 51633.7,
-            "std": 17664.373,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 158.719,
-            "std": 9.924,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 19871.265,
-            "std": 1241.914,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 31.744,
-            "std": 1.985,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.248,
-            "std": 0.016,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.15943190753459935,
+          "stoi_vs_noisy": -1.5060408692146865e-05
         }
       },
       {
@@ -1023,40 +632,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 1.617,
-            "std": 0.334,
+            "mean": 1.616523115407853,
+            "std": 0.33358296644686886,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.898,
-            "std": 0.05,
+            "mean": 0.8979397818362808,
+            "std": 0.04951892532138178,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 49626.095,
-            "std": 12833.555,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 161.214,
-            "std": 10.649,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20185.359,
-            "std": 1331.112,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 32.243,
-            "std": 2.13,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.252,
-            "std": 0.017,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2092120477131436,
+          "stoi_vs_noisy": -0.008807829973343062
         }
       },
       {
@@ -1064,40 +650,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 2.676,
-            "std": 0.326,
+            "mean": 2.6762987985843565,
+            "std": 0.3264047398786575,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.943,
-            "std": 0.056,
+            "mean": 0.9426120036742304,
+            "std": 0.05628463158075392,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 58309.659,
-            "std": 18072.115,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 185.656,
-            "std": 3.847,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 23250.219,
-            "std": 484.553,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 37.131,
-            "std": 0.769,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.29,
-            "std": 0.006,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.3441429865069505,
+          "stoi_vs_noisy": -0.001584578344772769
         }
       },
       {
@@ -1105,40 +668,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 1.655,
-            "std": 0.317,
+            "mean": 1.655270863147009,
+            "std": 0.3165081690034738,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.914,
-            "std": 0.042,
+            "mean": 0.9143914485448054,
+            "std": 0.042179047903620925,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 58250.762,
-            "std": 19996.457,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 170.676,
-            "std": 8.534,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21375.277,
-            "std": 1061.534,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.135,
-            "std": 1.707,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.267,
-            "std": 0.013,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.1965842672756739,
+          "stoi_vs_noisy": 0.0014950305082440662
         }
       },
       {
@@ -1146,40 +686,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 2.995,
-            "std": 0.461,
+            "mean": 2.9954545759573215,
+            "std": 0.46134855505797323,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.959,
-            "std": 0.032,
+            "mean": 0.9594594582885068,
+            "std": 0.03218934386833437,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 54094.659,
-            "std": 15035.702,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 182.17,
-            "std": 4.632,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22811.217,
-            "std": 582.518,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 36.434,
-            "std": 0.926,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.285,
-            "std": 0.007,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.3073608264690493,
+          "stoi_vs_noisy": -0.0028205949217616766
         }
       },
       {
@@ -1187,40 +704,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 1.805,
-            "std": 0.377,
+            "mean": 1.8045378865265265,
+            "std": 0.37706869928931586,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.911,
-            "std": 0.049,
+            "mean": 0.9113575807621598,
+            "std": 0.048810401834510936,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 51198.39,
-            "std": 15173.363,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 164.584,
-            "std": 6.43,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20604.565,
-            "std": 804.042,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 32.917,
-            "std": 1.286,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.257,
-            "std": 0.01,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.26855780147924646,
+          "stoi_vs_noisy": -0.0009123903791397048
         }
       },
       {
@@ -1228,40 +722,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 1.955,
-            "std": 0.383,
+            "mean": 1.9554940263430278,
+            "std": 0.38283742604749005,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.91,
-            "std": 0.056,
+            "mean": 0.9097708482453283,
+            "std": 0.05560100559579665,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 50994.452,
-            "std": 17177.629,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 165.265,
-            "std": 7.151,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20695.787,
-            "std": 889.224,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 33.053,
-            "std": 1.43,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.258,
-            "std": 0.011,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2953376457804726,
+          "stoi_vs_noisy": -0.007149618356798171
         }
       },
       {
@@ -1269,40 +740,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.056,
-            "std": 0.369,
+            "mean": 3.056388985543024,
+            "std": 0.3687520899738643,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.968,
-            "std": 0.029,
+            "mean": 0.9675836475123425,
+            "std": 0.028585243565393357,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 57244.333,
-            "std": 19882.703,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 181.635,
-            "std": 3.63,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22741.574,
-            "std": 454.355,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 36.327,
-            "std": 0.726,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.284,
-            "std": 0.006,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.2875906739916121,
+          "stoi_vs_noisy": -0.004268117471934008
         }
       },
       {
@@ -1310,40 +758,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 2.118,
-            "std": 0.529,
+            "mean": 2.117862064663957,
+            "std": 0.529362446582615,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.937,
-            "std": 0.044,
+            "mean": 0.9367957382486664,
+            "std": 0.04441201551036355,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 55499.927,
-            "std": 27589.442,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 173.322,
-            "std": 6.224,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21706.354,
-            "std": 782.92,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.664,
-            "std": 1.245,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.271,
-            "std": 0.01,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.28167005283076607,
+          "stoi_vs_noisy": -0.0011304358469879094
         }
       },
       {
@@ -1351,40 +776,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.474,
-            "std": 0.522,
+            "mean": 3.473749589920044,
+            "std": 0.5216400564211539,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.97,
-            "std": 0.027,
+            "mean": 0.9696112499498917,
+            "std": 0.027332139174448572,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 58220.4,
-            "std": 27412.694,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 178.668,
-            "std": 3.319,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22370.162,
-            "std": 413.331,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 35.734,
-            "std": 0.664,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.279,
-            "std": 0.005,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.24450139403343218,
+          "stoi_vs_noisy": -0.0034781872648652623
         }
       },
       {
@@ -1392,40 +794,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 2.388,
-            "std": 0.334,
+            "mean": 2.3883003897783235,
+            "std": 0.33387248891392196,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.939,
-            "std": 0.046,
+            "mean": 0.9386192613490079,
+            "std": 0.04593649755534637,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 53988.293,
-            "std": 17032.017,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 167.235,
-            "std": 6.198,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 20939.069,
-            "std": 774.858,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 33.447,
-            "std": 1.24,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.261,
-            "std": 0.01,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.4417729319595711,
+          "stoi_vs_noisy": -0.00522375209062742
         }
       },
       {
@@ -1433,40 +812,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 2.55,
-            "std": 0.3,
+            "mean": 2.549606743454933,
+            "std": 0.3000309009911999,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.947,
-            "std": 0.038,
+            "mean": 0.9472182644911434,
+            "std": 0.038397077763799865,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 51479.475,
-            "std": 20538.313,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 168.695,
-            "std": 7.017,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21127.904,
-            "std": 880.469,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 33.739,
-            "std": 1.403,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.264,
-            "std": 0.011,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.31860674917697906,
+          "stoi_vs_noisy": -0.004451575810886177
         }
       },
       {
@@ -1474,40 +830,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.502,
-            "std": 0.309,
+            "mean": 3.501953066849127,
+            "std": 0.30923803446510373,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.975,
-            "std": 0.029,
+            "mean": 0.9754012154568414,
+            "std": 0.02908241459068247,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 57468.293,
-            "std": 16951.251,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 178.336,
-            "std": 3.692,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 22331.925,
-            "std": 460.493,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 35.667,
-            "std": 0.738,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.279,
-            "std": 0.006,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.29606715935032524,
+          "stoi_vs_noisy": -0.005634399873127638
         }
       },
       {
@@ -1515,40 +848,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 2.744,
-            "std": 0.358,
+            "mean": 2.7435681309018816,
+            "std": 0.35756548797363125,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.934,
-            "std": 0.061,
+            "mean": 0.9340103765652298,
+            "std": 0.061330215294737915,
             "std_across": "recordings"
           },
-          "spike_count": {
-            "mean": 51975.619,
-            "std": 15733.634,
-            "std_across": "recordings"
-          },
-          "spike_count_per_frame": {
-            "mean": 172.267,
-            "std": 4.417,
-            "std_across": "recordings"
-          },
-          "spike_count_per_second": {
-            "mean": 21569.523,
-            "std": 551.474,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_timestep": {
-            "mean": 34.453,
-            "std": 0.883,
-            "std_across": "recordings"
-          },
-          "spike_rate_per_neuron": {
-            "mean": 0.269,
-            "std": 0.007,
-            "std_across": "recordings"
-          }
+          "pesq_vs_noisy": 0.3515824136279879,
+          "stoi_vs_noisy": -0.0038492962556206933
         }
       }
     ],

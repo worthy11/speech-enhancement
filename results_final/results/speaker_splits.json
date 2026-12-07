@@ -1,0 +1,50 @@
+{
+  "method": "GroupShuffleSplit",
+  "val_ratio": 0.2,
+  "random_state": 123,
+  "group_by": "speaker",
+  "split_id": "gss_val0.2_seed123",
+  "n_recordings": {
+    "train": 9219,
+    "val": 2353,
+    "test": 824
+  },
+  "speakers": {
+    "train": [
+      "p226",
+      "p227",
+      "p228",
+      "p230",
+      "p231",
+      "p236",
+      "p244",
+      "p250",
+      "p256",
+      "p258",
+      "p259",
+      "p267",
+      "p268",
+      "p269",
+      "p270",
+      "p273",
+      "p274",
+      "p276",
+      "p277",
+      "p278",
+      "p286",
+      "p287"
+    ],
+    "val": [
+      "p233",
+      "p239",
+      "p243",
+      "p254",
+      "p279",
+      "p282"
+    ],
+    "test": [
+      "p232",
+      "p257"
+    ]
+  }
+}

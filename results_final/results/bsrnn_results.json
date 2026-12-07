@@ -64,75 +64,85 @@
   "test_evaluation": {
     "overall": {
       "pesq": {
-        "mean": 3.115,
-        "std": 0.672,
+        "mean": 3.1147954676625798,
+        "std": 0.6715733481653424,
         "std_across": "recordings"
       },
       "stoi": {
-        "mean": 0.946,
-        "std": 0.052,
+        "mean": 0.9458870212486044,
+        "std": 0.05192089538154618,
         "std_across": "recordings"
-      }
+      },
+      "pesq_vs_noisy": 1.1474658948125191,
+      "stoi_vs_noisy": 0.024823977463775404
     },
     "by_snr": [
       {
         "snr": 2.5,
         "metrics": {
           "pesq": {
-            "mean": 2.566,
-            "std": 0.657,
+            "mean": 2.5659283894847555,
+            "std": 0.6566733562652848,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.914,
-            "std": 0.063,
+            "mean": 0.9139522109031188,
+            "std": 0.06307220869627558,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1465136647800316,
+          "stoi_vs_noisy": 0.04569189625305592
         }
       },
       {
         "snr": 7.5,
         "metrics": {
           "pesq": {
-            "mean": 3.017,
-            "std": 0.585,
+            "mean": 3.0171641504880293,
+            "std": 0.5849819504633395,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.945,
-            "std": 0.045,
+            "mean": 0.9451451956856363,
+            "std": 0.045116977302987506,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.2567202304173442,
+          "stoi_vs_noisy": 0.026283040615393882
         }
       },
       {
         "snr": 12.5,
         "metrics": {
           "pesq": {
-            "mean": 3.283,
-            "std": 0.525,
+            "mean": 3.282772869879497,
+            "std": 0.5245926910225067,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.957,
-            "std": 0.039,
+            "mean": 0.9574108824045893,
+            "std": 0.03947295404095986,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1838018709910667,
+          "stoi_vs_noisy": 0.017121230892680916
         }
       },
       {
         "snr": 17.5,
         "metrics": {
           "pesq": {
-            "mean": 3.6,
-            "std": 0.424,
+            "mean": 3.5998749493383895,
+            "std": 0.42440660855631346,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.967,
-            "std": 0.04,
+            "mean": 0.9673472298182023,
+            "std": 0.03981238045232009,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.0012363429163016,
+          "stoi_vs_noisy": 0.009991832079472185
         }
       }
     ],
@@ -141,75 +151,85 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.421,
-            "std": 0.467,
+            "mean": 3.4212394480298207,
+            "std": 0.46673928415599064,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.964,
-            "std": 0.04,
+            "mean": 0.9638430726684141,
+            "std": 0.04032343823852571,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 0.9404559789634335,
+          "stoi_vs_noisy": 0.011993736039337177
         }
       },
       {
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 2.634,
-            "std": 0.654,
+            "mean": 2.63428336599978,
+            "std": 0.6544179132076465,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.921,
-            "std": 0.059,
+            "mean": 0.9206228288937469,
+            "std": 0.059100938223504526,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1443139445490955,
+          "stoi_vs_noisy": 0.04365781030872384
         }
       },
       {
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 2.868,
-            "std": 0.658,
+            "mean": 2.8679824169859827,
+            "std": 0.6578092146265216,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.937,
-            "std": 0.047,
+            "mean": 0.9365998519689821,
+            "std": 0.047275637099303124,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.2558403805077791,
+          "stoi_vs_noisy": 0.03270392608345085
         }
       },
       {
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.647,
-            "std": 0.424,
+            "mean": 3.6468694907862966,
+            "std": 0.4236629762921173,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.966,
-            "std": 0.049,
+            "mean": 0.9660413112018558,
+            "std": 0.04926312118647252,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1202666948481306,
+          "stoi_vs_noisy": 0.007655938981082189
         }
       },
       {
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 3.008,
-            "std": 0.563,
+            "mean": 3.0079159406294305,
+            "std": 0.5634440488368888,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.942,
-            "std": 0.047,
+            "mean": 0.9424828143897593,
+            "std": 0.04736416498264483,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.2735927033137124,
+          "stoi_vs_noisy": 0.027973964495894732
         }
       }
     ],
@@ -219,15 +239,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.038,
-            "std": 0.485,
+            "mean": 3.0379853674343655,
+            "std": 0.4849584437119348,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.941,
-            "std": 0.056,
+            "mean": 0.9406338081090636,
+            "std": 0.05642991544412265,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.273114357675825,
+          "stoi_vs_noisy": 0.024308038252507158
         }
       },
       {
@@ -235,15 +257,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 1.903,
-            "std": 0.366,
+            "mean": 1.9031422989709037,
+            "std": 0.3663197489827106,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.868,
-            "std": 0.057,
+            "mean": 0.8677333103282068,
+            "std": 0.05747986890210222,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 0.7542576931771778,
+          "stoi_vs_noisy": 0.08645509473400759
         }
       },
       {
@@ -251,15 +275,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 2.182,
-            "std": 0.409,
+            "mean": 2.1821610700516474,
+            "std": 0.4085465599070482,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.901,
-            "std": 0.045,
+            "mean": 0.9005316306182749,
+            "std": 0.04511243368039674,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.0025909401121593,
+          "stoi_vs_noisy": 0.05801089748438226
         }
       },
       {
@@ -267,15 +293,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.255,
-            "std": 0.383,
+            "mean": 3.2550810039043427,
+            "std": 0.3834267432931706,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.949,
-            "std": 0.068,
+            "mean": 0.9486694176363104,
+            "std": 0.06806548823066917,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.4797405302524567,
+          "stoi_vs_noisy": 0.013096747047325774
         }
       },
       {
@@ -283,15 +311,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 2.482,
-            "std": 0.43,
+            "mean": 2.482092915511713,
+            "std": 0.42990810349523817,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.914,
-            "std": 0.051,
+            "mean": 0.9138434997843968,
+            "std": 0.050551005375447385,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.240981994605646,
+          "stoi_vs_noisy": 0.04502056982224034
         }
       },
       {
@@ -299,15 +329,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.409,
-            "std": 0.385,
+            "mean": 3.4087857676715387,
+            "std": 0.38514367590012416,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.971,
-            "std": 0.027,
+            "mean": 0.9705707642564709,
+            "std": 0.02689527442085965,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1321483298045836,
+          "stoi_vs_noisy": 0.013484198330081854
         }
       },
       {
@@ -315,15 +347,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 2.501,
-            "std": 0.418,
+            "mean": 2.5005998611450195,
+            "std": 0.41826813798073476,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.919,
-            "std": 0.047,
+            "mean": 0.9186247581463747,
+            "std": 0.047038129043939496,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1676243007183076,
+          "stoi_vs_noisy": 0.045926117517146814
         }
       },
       {
@@ -331,15 +365,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 2.745,
-            "std": 0.518,
+            "mean": 2.744728582245963,
+            "std": 0.5181838108458585,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.936,
-            "std": 0.041,
+            "mean": 0.9364418925367398,
+            "std": 0.04078913541952047,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.3374175145512535,
+          "stoi_vs_noisy": 0.029694280727115996
         }
       },
       {
@@ -347,15 +383,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.576,
-            "std": 0.371,
+            "mean": 3.575874793820265,
+            "std": 0.37055699934075964,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.957,
-            "std": 0.051,
+            "mean": 0.9573918881377337,
+            "std": 0.05141788496204577,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.2437189817428589,
+          "stoi_vs_noisy": 0.013195306118730543
         }
       },
       {
@@ -363,15 +401,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 2.854,
-            "std": 0.394,
+            "mean": 2.853860406648545,
+            "std": 0.3936842457208955,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.942,
-            "std": 0.037,
+            "mean": 0.9423307559685871,
+            "std": 0.037348314718466086,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.39517381077721,
+          "stoi_vs_noisy": 0.029434337932025767
         }
       },
       {
@@ -379,15 +419,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.541,
-            "std": 0.336,
+            "mean": 3.5408984626211772,
+            "std": 0.3355634356190326,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.969,
-            "std": 0.032,
+            "mean": 0.9688088373069111,
+            "std": 0.03208715990854052,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 0.8528047131329051,
+          "stoi_vs_noisy": 0.0065287840966427035
         }
       },
       {
@@ -395,15 +437,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 2.858,
-            "std": 0.38,
+            "mean": 2.8581463302054058,
+            "std": 0.3798557392587477,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.94,
-            "std": 0.041,
+            "mean": 0.9403315339386994,
+            "std": 0.04056875218148989,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.3221662451581258,
+          "stoi_vs_noisy": 0.028061562797399908
         }
       },
       {
@@ -411,15 +455,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 3.058,
-            "std": 0.491,
+            "mean": 3.057580155985696,
+            "std": 0.4908029566546059,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.943,
-            "std": 0.045,
+            "mean": 0.9433034277844717,
+            "std": 0.04513731650575111,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.397423775423141,
+          "stoi_vs_noisy": 0.026382961182345288
         }
       },
       {
@@ -427,15 +473,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.779,
-            "std": 0.282,
+            "mean": 3.7790827183496383,
+            "std": 0.2817375377228617,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.975,
-            "std": 0.027,
+            "mean": 0.9751690129581153,
+            "std": 0.0269620705157776,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.0102844067982262,
+          "stoi_vs_noisy": 0.0033172479738388105
         }
       },
       {
@@ -443,15 +491,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 3.172,
-            "std": 0.491,
+            "mean": 3.17154406919712,
+            "std": 0.49077009118018056,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.959,
-            "std": 0.038,
+            "mean": 0.9593525591583246,
+            "std": 0.03751144557130608,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.335352057363929,
+          "stoi_vs_noisy": 0.02142638506267036
         }
       },
       {
@@ -459,15 +509,17 @@
         "noise_type": "bus",
         "metrics": {
           "pesq": {
-            "mean": 3.714,
-            "std": 0.352,
+            "mean": 3.7137707650661467,
+            "std": 0.35231133958536204,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.976,
-            "std": 0.027,
+            "mean": 0.9762270078235147,
+            "std": 0.027121308816455487,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 0.48452256917953473,
+          "stoi_vs_noisy": 0.003137570608757745
         }
       },
       {
@@ -475,15 +527,17 @@
         "noise_type": "cafe",
         "metrics": {
           "pesq": {
-            "mean": 3.29,
-            "std": 0.464,
+            "mean": 3.2898171093405746,
+            "std": 0.46447448562339855,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.957,
-            "std": 0.047,
+            "mean": 0.9570429679865403,
+            "std": 0.04688750591210278,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.3432896515218222,
+          "stoi_vs_noisy": 0.013199954546905035
         }
       },
       {
@@ -491,15 +545,17 @@
         "noise_type": "living",
         "metrics": {
           "pesq": {
-            "mean": 3.518,
-            "std": 0.339,
+            "mean": 3.5184337317943575,
+            "std": 0.339086649047481,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.968,
-            "std": 0.03,
+            "mean": 0.9675985871848158,
+            "std": 0.029631412232898974,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.2874337375164036,
+          "stoi_vs_noisy": 0.015928746882786227
         }
       },
       {
@@ -507,15 +563,17 @@
         "noise_type": "office",
         "metrics": {
           "pesq": {
-            "mean": 3.965,
-            "std": 0.287,
+            "mean": 3.9646589174503233,
+            "std": 0.2867316095048718,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.982,
-            "std": 0.033,
+            "mean": 0.9822885944820486,
+            "std": 0.032870488057704955,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 0.7587730099515215,
+          "stoi_vs_noisy": 0.0012529791520795586
         }
       },
       {
@@ -523,15 +581,17 @@
         "noise_type": "psquare",
         "metrics": {
           "pesq": {
-            "mean": 3.516,
-            "std": 0.327,
+            "mean": 3.515542683147249,
+            "std": 0.32675578673712274,
             "std_across": "recordings"
           },
           "stoi": {
-            "mean": 0.954,
-            "std": 0.049,
+            "mean": 0.9541242147944724,
+            "std": 0.04888278474207532,
             "std_across": "recordings"
-          }
+          },
+          "pesq_vs_noisy": 1.1235569658733553,
+          "stoi_vs_noisy": 0.016264541973621927
         }
       }
     ],

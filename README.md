@@ -17,52 +17,76 @@ Kod źródłowy eksperymentów znajduje się w pliku [`experiment_frozen.ipynb`]
 | **Eksperymenty**         | instancje modeli, parametry treningu, pętla uczenia, ewaluacja testowa i zapis do JSON/CSV                                |
 | **Wizualizacja wyników** | tabele/wykresy z gotowych `*_results.json` (metryki, heatmapy, RTF, aktywność impulsowa, bootstrap, spektrogramy)         |
 
-### Trening i ewaluacja
+### Scenariusze uruchomienia
 
-Należy uruchomić kolejno sekcje od **Wstępny setup** do **Eksperymenty**.
+Katalog `results_final` to archiwum wyników pracy; nowe eksperymenty należy zapisywać w osobnym `OUTPUT_DIR`. Wyróżnia się trzy scenariusze uruchomienia kodu źródłowego:
 
-Trening i ewaluacja są zabezpieczone flagą `RESULTS_PRESENT`: jeśli w `RESULTS_DIR` istnieje już `{pipeline}_results.json`, dana pętla pomija ten model i nie nadpisuje wyników. Aby wymusić ponowny trening/ewaluację, należy usunąć lub przenieść plik z wynikami.
+1. **Ponowne generowanie wykresów z istniejących danych**
 
-### Wizualizacja danych
+   Należy uruchomić sekcje **Wstępny setup** oraz **Wizualizacja wyników**. Wystarczą pliki `*_results.json` / CSV w `results_final/results/`. Generowanie spektrogramów jest wyjątkiem i wymaga ponownej inferencji, dostępu do nagrań WAV oraz wag wszystkich prezentowanych modeli (sekcja **Definicje podejść** i komórka **Instancje podejść** w sekcji **Eksperymenty**).
 
-Przy gotowych wynikach w `results_final/results/` nie trzeba powtarzać treningu; wystarczy uruchomić kolejno sekcje **Wstępny setup** oraz **Wizualizacja wyników**.
+2. **Ponowna ewaluacja z użyciem istniejących wag**
 
-**Uwaga:** Wizualizacja spektrogramów wymaga dodatkowo sekcji **Definicje podejść** oraz komórki **Instancje podejść**, ponieważ odtwarzają sygnał na wyjściu modeli.
+   Należy usunąć lub przenieść wybrany `{pipeline}_results.json` (ewentualnie powiązany `*_per_sample.csv`), pozostawiając checkpointy w `results_final/results/models/`, a następnie uruchomić sekcje od **Wstępny setup** do **Eksperymenty**. Dla `noisy` i `wiener` checkpointy ANN/SNN nie są wymagane; dla `bsrnn` potrzebny jest plik wag BSRNN (`BSRNN/saved_model/checkpoint` lub `BSRNN_CHECKPOINT_PATH`).
 
-## Zależności
+3. **Ponowny trening od początku**
 
-Lista pakietów znajduje się w pliku [`requirements.txt`](requirements.txt).
+   Należy usunąć lub przenieść zarówno `{pipeline}_results.json`, jak i odpowiadające checkpointy (`*_last.pt`, `*_best.pt`, `*_final.pt` oraz powiązane `*_config.json`) w `MODEL_DIR`. Samo usunięcie `*_results.json` nie wymusza treningu od zera - notebook może wczytać istniejący checkpoint i wznowić uczenie.
 
-Środowisko jest przeznaczone do dalszego uruchamiania/ponownej generacji wykresów i nie stanowi dokładnej rekonstrukcji środowiska wykorzystanego w pierwotnym treningu.
+Zabezpieczenie `RESULTS_PRESENT`: jeśli w `RESULTS_DIR` istnieje `{pipeline}_results.json`, pętla treningu/ewaluacji pomija ten model i nie nadpisuje wyników.
 
-Instalacja:
+### Zależności
+
+Lista pakietów znajduje się w [`requirements.txt`](requirements.txt). Plik nie stanowi dokładnej rekonstrukcji pierwotnego środowiska treningowego. PyTorch (`torch` / `torchaudio`) należy zainstalować osobno zgodnie z OS i dostępnością CUDA ([pytorch.org](https://pytorch.org/get-started/locally/)).
 
 ```bash
 python -m pip install -r requirements.txt
+# następnie należy zainstalować torch / torchaudio wg platformy
 ```
 
 ## Zbiór danych
 
 **Źródło:** depozyt Edinburgh DataShare (DOI [10.7488/ds/2117](https://doi.org/10.7488/ds/2117)).
-Notebook z kodem źródłowym rozpakowuje wskazany `voicebank-demand.zip` z Dysku Google do `/content/voicebank-demand`.
+
+Oczekiwana struktura katalogu podanego ścieżką `DATA_DIR` (domyślnie `voicebank-demand/`):
+
+```
+voicebank-demand/
+├── train/
+│   ├── clean/
+│   └── noisy/
+├── test/
+│   ├── clean/
+│   └── noisy/
+└── logs/
+    ├── train.txt
+    └── test.txt
+```
+
+### Podział mówców
+
+Oficjalny zbiór jest podzielony na podzbiory treningowy i testowy. Dodatkowo z oficjalnego `train` wydzielono podzbiór walidacyjny według komórki **Wydzielenie zbioru walidacyjnego** w sekcji **Ładowanie danych** (`GroupShuffleSplit`, `val_ratio=0.2`, `random_state=123`, grupowanie po mówcy).
+
+Dokładne listy identyfikatorów mówców: [`results_final/results/speaker_splits.json`](results_final/results/speaker_splits.json) (22 / 6 / 2 mówców; 9219 / 2353 / 824 nagrań).
 
 ## Wyniki: `results_final/`
 
-Notebook zapisuje artefakty do `OUTPUT_DIR` (domyślnie `results_final`). Struktura katalogu jest następująca:
+Notebook zapisuje artefakty do `OUTPUT_DIR` (domyślnie `results_final`). Struktura:
 
 ```
 results_final/
-├── results/          # JSON/CSV ewaluacji, konfiguracje, checkpointy
+├── results/          # JSON/CSV ewaluacji, konfiguracje, checkpointy, speaker_splits.json
 │   └── models/       # punkty kontrolne ANN/SNN (*.pt)
 └── figures/          # wykresy PDF (+ JSON metryk spektrogramów)
 ```
 
 ### `results_final/results/`
 
-- `*_results.json` - pełna ewaluacja testowa (overall, SNR, typ szumu, SNR-typ szumu, efficiency, per-sample) dla podejść: `noisy`, `wiener`, `ann_small_seed123`, `ann_large_seed123`, `snn_steps_5_seed123`, `snn_steps_10_seed123`, `bsrnn`
-- `*_per_sample.csv` - metryki per nagranie
-- `*_experiment_config.json` - konfiguracja preprocessingu / modelu / treningu (ANN, SNN)
-- `paired_comparisons.json`, `paired_ann_small_vs_snn.json` - porównania sparowane z bootstrapowym PU
+- `*_results.json`: pełna ewaluacja testowa (overall, SNR, typ szumu, SNR-typ szumu, efficiency, per-sample) dla: `noisy`, `wiener`, `ann_small_seed123`, `ann_large_seed123`, `snn_steps_5_seed123`, `snn_steps_10_seed123`, `bsrnn`
+- `*_per_sample.csv`: metryki per nagranie
+- `*_experiment_config.json`: konfiguracja preprocessingu / modelu / treningu (ANN, SNN)
+- `speaker_splits.json`: listy mówców train/val/test
+- `paired_comparisons.json`, `paired_ann_small_vs_snn.json`: porównania sparowane z bootstrapowym PU
 
 ### `results_final/figures/`
 
@@ -93,9 +117,13 @@ Katalog `results_final/results/models/` gromadzi dla każdego modelu (`ann_small
 
 ### BSRNN (zewnętrzny punkt odniesienia)
 
-- **Repozytorium:** nieoficjalna implementacja [sungwon23/BSRNN](https://github.com/sungwon23/BSRNN) (`https://github.com/sungwon23/BSRNN.git`)
+- **Repozytorium:** [sungwon23/BSRNN](https://github.com/sungwon23/BSRNN) (`https://github.com/sungwon23/BSRNN.git`)
 - **Commit:** `5731ef92fb47a9e20a2a82684fec58b51dd369ee` (notebook wymusza `git checkout` tej rewizji)
-- **Plik wag:** `saved_model/checkpoint` z tego repozytorium (model wcześniej wytrenowany na VoiceBank-DEMAND)
-- Ścieżka wskazana w notebooku to kopia tego pliku
+- **Domyślny plik wag:** `BSRNN/saved_model/checkpoint` w sklonowanym repozytorium
+- **Nadpisanie ścieżki:** zmienna środowiskowa `BSRNN_CHECKPOINT_PATH` albo ustawienie `BSRNN_CHECKPOINT_PATH` w komórce katalogów notebooka
 
 Konfiguracja użyta przy ewaluacji: `num_channel=64`, `num_layer=5`, STFT `n_fft=512`, hop `128`.
+
+## Licencja
+
+Własny kod: [`LICENSE`](LICENSE) (MIT), z zastrzeżeniem licencji danych i zewnętrznych komponentów.
