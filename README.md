@@ -124,6 +124,11 @@ Katalog `results_final/results/models/` gromadzi dla każdego modelu (`ann_small
 
 Konfiguracja użyta przy ewaluacji: `num_channel=64`, `num_layer=5`, STFT `n_fft=512`, hop `128`.
 
+## Wersja końcowa
+
+Końcowa wersja materiałów odpowiadająca pracy dyplomowej jest oznaczona tagiem git `thesis-final`:
+https://github.com/worthy11/speech-enhancement/tree/thesis-final
+
 ## Licencja
 
 Własny kod: [`LICENSE`](LICENSE) (MIT), z zastrzeżeniem licencji danych i zewnętrznych komponentów.
